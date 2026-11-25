@@ -1,117 +1,69 @@
-# CharlotteSweets - Sweet Shop Project 🍰💐
+# Charlotte Sweets Admin Dashboard
 
-## Project Description
+A React admin dashboard for a multi-branch sweets and flowers business. Owners and managers use it to run branches, staff, products, banners, orders and payment reports from one place.
 
-CharlotteSweets is a comprehensive web project for a sweet shop, providing an attractive and user-friendly interface to showcase products, manage orders, and display important reports and statistics. The project was developed using React.js and a number of modern libraries to enhance performance and user experience. The project connects to an external API for data retrieval.
+**Live:** https://charlotte.mlmcosmo.com/ (needs an admin account)
 
-## Project Preview
+## Features
 
-[Add a link to a live preview of the project here if available]
+- **Login and session:** token-based sign-in, logout, profile page and password change.
+- **Home overview:** statistics cards, an orders pie chart (Recharts) and lists of pending requests.
+- **Branches:** add, edit and delete branches, with an interactive map (Leaflet and address search) to pick and view locations.
+- **People:** manage managers, sales staff, chefs and delivery representatives. Approve or reject pending manager and sales sign-ups, and open a details page for each person.
+- **Products and categories:** manage products, flowers and specialties, and see all product requests with image, type and branch.
+- **Ads:** create, update and delete banner ads, with a details page for each.
+- **Order workflow:** separate views for new, pending, completed, delivered, rejected and returned orders, plus an all-requests list and an order details page.
+- **Payments and business:** payment reports and business data with deposit, remaining amount and total price per order.
+- **UI:** responsive Bootstrap layout, sidebar and navbar, framer-motion animations, toast and SweetAlert2 messages, loading spinners and a 404 page.
 
-## Technologies Used
+## Tech stack
 
-*   **React.js:** ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) A JavaScript library for building interactive user interfaces.
-*   **axios:** ![axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios) A library for making HTTP requests to the API.
-*   **Bootstrap:** ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white) A responsive CSS framework for designing the user interface.
-*   **Font Awesome (v4.7.0):** ![Font Awesome](https://img.shields.io/badge/Font_Awesome-339AF0?style=for-the-badge&logo=font-awesome&logoColor=white) A popular icon library for adding attractive icons.
-*   **Framer Motion:** ![Framer Motion](https://img.shields.io/badge/Framer_Motion-B8B8B8?style=for-the-badge&logo=framer) A library for smooth animations.
-*   **Leaflet & Leaflet-Geosearch:** ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white) Libraries for creating interactive maps and displaying delivery locations.
-*   **Moment:** ![Moment.js](https://img.shields.io/badge/Moment.js-000000?style=for-the-badge&logo=moment.js&logoColor=white) A library for handling dates and times in various formats.
-*   **React Datepicker:** A library for selecting dates easily.
-*   **React Hot Toast:** A library for displaying attractive notifications and alerts.
-*   **React Leaflet:** A library for integrating Leaflet with React.
-*   **React Router DOM (v7.1.3):** A library for navigating between pages within the application.
-*   **React Scripts (v5.0.1):** A set of tools for developing React applications (used by Create React App).
-*   **React Spinners:** A library for creating loading indicators while fetching data.
-*   **Recharts:** A library for creating charts to display statistics.
-*   **SweetAlert2:** A library for creating custom alert windows.
-*   **"@babel/plugin-proposal-private-property-in-object": "^7.21.11":** Babel plugin for handling private properties in objects.
+| Area | Tools |
+| --- | --- |
+| Framework | React 19, Create React App (react-scripts 5) |
+| Routing | React Router 7 |
+| HTTP | Axios |
+| UI | Bootstrap 5, Font Awesome 4.7, framer-motion |
+| Maps | Leaflet, React Leaflet, leaflet-geosearch |
+| Charts | Recharts |
+| Dates and feedback | moment, react-datepicker, react-hot-toast, SweetAlert2, react-spinners |
 
-## Prerequisites
+## Getting started
 
-*   Node.js (preferably version >=18.0.0)
-*   npm or yarn
-*   Obtain an Authentication Token from the API.
+Requirements: Node.js 18 or newer and npm.
 
-## How to Run the Project
+```bash
+git clone https://github.com/Amrr-Maherr/Charlotte--Sweets.git
+cd Charlotte--Sweets
+npm install
+npm start
+```
 
-1.  **Clone the repository:**
+The app opens at http://localhost:3000. Sign in with an admin account from the backend. The login response token is saved in `localStorage` (`AuthToken`) and sent with each request. No `.env` file is needed.
 
-    ```bash
-    git clone https://github.com/Amrr-Maherr/Charlotte--Sweets.git
-    cd Charlotte--Sweets
-    ```
+## Scripts
 
-2.  **Install dependencies:**
+| Command | What it does |
+| --- | --- |
+| `npm start` | Run the dev server |
+| `npm run build` | Create a production build |
+| `npm test` | Run tests |
 
-    ```bash
-    npm install
-    # or
-    yarn install
-    ```
+## Project structure
 
-3.  **Configure environment variables:**
+```
+src/
+  Pages/Dashboard/   Page for each section (Home, Branches, Managers, Orders, ...)
+  Components/        Shared pieces (SideBar, NavBar, Chart, OrderBox, ...)
+  Style/             CSS for each page and component
+  Assets/            Images and icons
+  App.js             Routes
+```
 
-    *   Create a `.env` file in the project root (if it doesn't exist).
-    *   Add the following environment variable:
+## Backend
 
-        ```
-        REACT_APP_API_TOKEN=YOUR_API_TOKEN
-        ```
+The app talks to a REST API at `https://management.mlmcosmo.com/api` (branches, managers, sales, chefs, banners, orders, reports and more). The API is not part of this repo, so you need access to it to see real data.
 
-        *   Replace `YOUR_API_TOKEN` with the Authentication Token you obtained from the API.
+## Author
 
-4.  **Run the application:**
-
-    ```bash
-    npm start
-    # or
-    yarn start
-    ```
-
-    The application will open in your browser at `http://localhost:3000`.
-
-## npm Commands Used
-
-*   **`npm start`:** To run the application in development mode.
-*   **`npm build`:** To create a production-ready build of the application.
-*   **`npm test`:** To run tests (if available).
-*   **`npm eject`:** To eject react-scripts configurations (not recommended unless absolutely necessary).
-
-## Project Structure
-Use code with caution.
-Markdown
-CharlotteSweets/
-├── README.md # This file
-├── package.json # Project information and dependencies
-├── public/ # Static files (e.g., index.html)
-├── src/ # Source code
-│ ├── App.js # Main application component
-│ ├── components/ # Reusable React components
-│ ├── Pages/ # Page components
-│ │ ├── Dashboard/ # Dashboard components
-│ │ │ ├── ... # ...
-│ ├── index.js # Application entry point
-│ ├── ...
-├── node_modules/ # Installed dependencies
-└── ...
-
-## Notes
-
-*   The project connects to an external API for data retrieval. Make sure the API is running correctly and you have a valid Authentication Token.
-*   You can customize the look and feel of the application by modifying the CSS files in the `src` folder.
-*   Local storage is used to save the token.
-
-## Contributing
-
-If you would like to contribute to this project, please follow these steps:
-
-1.  Fork the repository.
-2.  Create a new branch for the feature or fix.
-3.  Write the code and implement the tests (if available).
-4.  Commit the changes.
-5.  Create a pull request to the original repository.
-
-## License
-
-This project is licensed under the [Specify the license type here, e.g., MIT License].
+Built by [Amr Maher](https://github.com/Amrr-Maherr), front-end developer.
