@@ -4,7 +4,6 @@ import { getAuthToken } from "@/lib/auth";
 import { API_URL } from "@/lib/api";
 
 import { useEffect, useState } from "react";
-import "@/styles/TotalPendingRequests.css";
 import axios from "axios";
 import "font-awesome/css/font-awesome.min.css"; // Import Font Awesome CSS
 

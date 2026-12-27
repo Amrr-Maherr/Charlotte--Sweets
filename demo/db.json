@@ -146,7 +146,10 @@
       "phone": "01130000271",
       "image": "https://i.pravatar.cc/150?img=11",
       "status": "active",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "verified_at": "2026-02-11 10:21:00",
       "created_at": "2026-02-02 09:11:00"
     },
@@ -158,7 +161,10 @@
       "phone": "01130000542",
       "image": "https://i.pravatar.cc/150?img=12",
       "status": "active",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "verified_at": "2026-03-12 10:22:00",
       "created_at": "2026-03-03 09:12:00"
     },
@@ -170,7 +176,10 @@
       "phone": "01130000813",
       "image": "https://i.pravatar.cc/150?img=13",
       "status": "pending",
-      "branch": "Charlotte Sweets - Damietta 4",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Damietta 4"
+      },
       "verified_at": "2026-04-13 10:23:00",
       "created_at": "2026-04-04 09:13:00"
     },
@@ -182,7 +191,10 @@
       "phone": "01130001084",
       "image": "https://i.pravatar.cc/150?img=14",
       "status": "active",
-      "branch": "Charlotte Sweets - Zagazig 5",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Zagazig 5"
+      },
       "verified_at": "2026-05-14 10:24:00",
       "created_at": "2026-05-05 09:14:00"
     },
@@ -194,7 +206,10 @@
       "phone": "01130001355",
       "image": "https://i.pravatar.cc/150?img=15",
       "status": "active",
-      "branch": "Charlotte Sweets - Mansoura 6",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Mansoura 6"
+      },
       "verified_at": "2026-06-15 10:25:00",
       "created_at": "2026-06-06 09:15:00"
     },
@@ -206,7 +221,10 @@
       "phone": "01130001626",
       "image": "https://i.pravatar.cc/150?img=16",
       "status": "pending",
-      "branch": "Charlotte Sweets - Cairo 7",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 7"
+      },
       "verified_at": "2026-07-16 10:26:00",
       "created_at": "2026-07-07 09:16:00"
     },
@@ -218,7 +236,10 @@
       "phone": "01130001897",
       "image": "https://i.pravatar.cc/150?img=17",
       "status": "active",
-      "branch": "Charlotte Sweets - Alexandria 8",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 8"
+      },
       "verified_at": "2026-08-17 10:27:00",
       "created_at": "2026-08-08 09:17:00"
     },
@@ -230,7 +251,10 @@
       "phone": "01130002168",
       "image": "https://i.pravatar.cc/150?img=18",
       "status": "active",
-      "branch": "Charlotte Sweets - Cairo 1",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 1"
+      },
       "verified_at": "2026-09-18 10:28:00",
       "created_at": "2026-09-01 09:18:00"
     },
@@ -242,7 +266,10 @@
       "phone": "01130002439",
       "image": "https://i.pravatar.cc/150?img=19",
       "status": "pending",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "verified_at": "2026-01-10 10:20:00",
       "created_at": "2026-01-02 09:10:00"
     }
@@ -256,7 +283,10 @@
       "phone": "01130000271",
       "image": "https://i.pravatar.cc/150?img=11",
       "status": "active",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "verified_at": "2026-02-11 10:21:00",
       "created_at": "2026-02-02 09:11:00",
       "orders_count": 94
@@ -269,7 +299,10 @@
       "phone": "01130000542",
       "image": "https://i.pravatar.cc/150?img=12",
       "status": "active",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "verified_at": "2026-03-12 10:22:00",
       "created_at": "2026-03-03 09:12:00",
       "orders_count": 50
@@ -282,7 +315,10 @@
       "phone": "01130000813",
       "image": "https://i.pravatar.cc/150?img=13",
       "status": "pending",
-      "branch": "Charlotte Sweets - Damietta 4",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Damietta 4"
+      },
       "verified_at": "2026-04-13 10:23:00",
       "created_at": "2026-04-04 09:13:00",
       "orders_count": 113
@@ -295,7 +331,10 @@
       "phone": "01130001084",
       "image": "https://i.pravatar.cc/150?img=14",
       "status": "active",
-      "branch": "Charlotte Sweets - Zagazig 5",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Zagazig 5"
+      },
       "verified_at": "2026-05-14 10:24:00",
       "created_at": "2026-05-05 09:14:00",
       "orders_count": 178
@@ -308,7 +347,10 @@
       "phone": "01130001355",
       "image": "https://i.pravatar.cc/150?img=15",
       "status": "active",
-      "branch": "Charlotte Sweets - Mansoura 6",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Mansoura 6"
+      },
       "verified_at": "2026-06-15 10:25:00",
       "created_at": "2026-06-06 09:15:00",
       "orders_count": 24
@@ -321,7 +363,10 @@
       "phone": "01130001626",
       "image": "https://i.pravatar.cc/150?img=16",
       "status": "pending",
-      "branch": "Charlotte Sweets - Cairo 7",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 7"
+      },
       "verified_at": "2026-07-16 10:26:00",
       "created_at": "2026-07-07 09:16:00",
       "orders_count": 30
@@ -334,7 +379,10 @@
       "phone": "01130001897",
       "image": "https://i.pravatar.cc/150?img=17",
       "status": "active",
-      "branch": "Charlotte Sweets - Alexandria 8",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 8"
+      },
       "verified_at": "2026-08-17 10:27:00",
       "created_at": "2026-08-08 09:17:00",
       "orders_count": 149
@@ -347,7 +395,10 @@
       "phone": "01130002168",
       "image": "https://i.pravatar.cc/150?img=18",
       "status": "active",
-      "branch": "Charlotte Sweets - Cairo 1",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 1"
+      },
       "verified_at": "2026-09-18 10:28:00",
       "created_at": "2026-09-01 09:18:00",
       "orders_count": 36
@@ -362,7 +413,10 @@
       "phone": "01130000271",
       "image": "https://i.pravatar.cc/150?img=11",
       "status": "active",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "verified_at": "2026-02-11 10:21:00",
       "created_at": "2026-02-02 09:11:00",
       "total_sales": 115863
@@ -375,7 +429,10 @@
       "phone": "01130000542",
       "image": "https://i.pravatar.cc/150?img=12",
       "status": "active",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "verified_at": "2026-03-12 10:22:00",
       "created_at": "2026-03-03 09:12:00",
       "total_sales": 172774
@@ -388,7 +445,10 @@
       "phone": "01130000813",
       "image": "https://i.pravatar.cc/150?img=13",
       "status": "pending",
-      "branch": "Charlotte Sweets - Damietta 4",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Damietta 4"
+      },
       "verified_at": "2026-04-13 10:23:00",
       "created_at": "2026-04-04 09:13:00",
       "total_sales": 35204
@@ -401,7 +461,10 @@
       "phone": "01130001084",
       "image": "https://i.pravatar.cc/150?img=14",
       "status": "active",
-      "branch": "Charlotte Sweets - Zagazig 5",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Zagazig 5"
+      },
       "verified_at": "2026-05-14 10:24:00",
       "created_at": "2026-05-05 09:14:00",
       "total_sales": 153021
@@ -414,7 +477,10 @@
       "phone": "01130001355",
       "image": "https://i.pravatar.cc/150?img=15",
       "status": "active",
-      "branch": "Charlotte Sweets - Mansoura 6",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Mansoura 6"
+      },
       "verified_at": "2026-06-15 10:25:00",
       "created_at": "2026-06-06 09:15:00",
       "total_sales": 76281
@@ -427,7 +493,10 @@
       "phone": "01130001626",
       "image": "https://i.pravatar.cc/150?img=16",
       "status": "pending",
-      "branch": "Charlotte Sweets - Cairo 7",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 7"
+      },
       "verified_at": "2026-07-16 10:26:00",
       "created_at": "2026-07-07 09:16:00",
       "total_sales": 29829
@@ -440,7 +509,10 @@
       "phone": "01130001897",
       "image": "https://i.pravatar.cc/150?img=17",
       "status": "active",
-      "branch": "Charlotte Sweets - Alexandria 8",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 8"
+      },
       "verified_at": "2026-08-17 10:27:00",
       "created_at": "2026-08-08 09:17:00",
       "total_sales": 42530
@@ -453,7 +525,10 @@
       "phone": "01130002168",
       "image": "https://i.pravatar.cc/150?img=18",
       "status": "active",
-      "branch": "Charlotte Sweets - Cairo 1",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 1"
+      },
       "verified_at": "2026-09-18 10:28:00",
       "created_at": "2026-09-01 09:18:00",
       "total_sales": 133677
@@ -468,7 +543,10 @@
       "phone": "01130000271",
       "image": "https://i.pravatar.cc/150?img=11",
       "status": "active",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "verified_at": "2026-02-11 10:21:00",
       "created_at": "2026-02-02 09:11:00",
       "orders_count": 137
@@ -481,7 +559,10 @@
       "phone": "01130000542",
       "image": "https://i.pravatar.cc/150?img=12",
       "status": "active",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "verified_at": "2026-03-12 10:22:00",
       "created_at": "2026-03-03 09:12:00",
       "orders_count": 47
@@ -494,7 +575,10 @@
       "phone": "01130000813",
       "image": "https://i.pravatar.cc/150?img=13",
       "status": "pending",
-      "branch": "Charlotte Sweets - Damietta 4",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Damietta 4"
+      },
       "verified_at": "2026-04-13 10:23:00",
       "created_at": "2026-04-04 09:13:00",
       "orders_count": 91
@@ -507,7 +591,10 @@
       "phone": "01130001084",
       "image": "https://i.pravatar.cc/150?img=14",
       "status": "active",
-      "branch": "Charlotte Sweets - Zagazig 5",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Zagazig 5"
+      },
       "verified_at": "2026-05-14 10:24:00",
       "created_at": "2026-05-05 09:14:00",
       "orders_count": 53
@@ -520,7 +607,10 @@
       "phone": "01130001355",
       "image": "https://i.pravatar.cc/150?img=15",
       "status": "active",
-      "branch": "Charlotte Sweets - Mansoura 6",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Mansoura 6"
+      },
       "verified_at": "2026-06-15 10:25:00",
       "created_at": "2026-06-06 09:15:00",
       "orders_count": 171
@@ -533,7 +623,10 @@
       "phone": "01130001626",
       "image": "https://i.pravatar.cc/150?img=16",
       "status": "pending",
-      "branch": "Charlotte Sweets - Cairo 7",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 7"
+      },
       "verified_at": "2026-07-16 10:26:00",
       "created_at": "2026-07-07 09:16:00",
       "orders_count": 138
@@ -546,7 +639,10 @@
       "phone": "01130001897",
       "image": "https://i.pravatar.cc/150?img=17",
       "status": "active",
-      "branch": "Charlotte Sweets - Alexandria 8",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 8"
+      },
       "verified_at": "2026-08-17 10:27:00",
       "created_at": "2026-08-08 09:17:00",
       "orders_count": 45
@@ -559,7 +655,10 @@
       "phone": "01130002168",
       "image": "https://i.pravatar.cc/150?img=18",
       "status": "active",
-      "branch": "Charlotte Sweets - Cairo 1",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 1"
+      },
       "verified_at": "2026-09-18 10:28:00",
       "created_at": "2026-09-01 09:18:00",
       "orders_count": 174
@@ -572,7 +671,10 @@
       "phone": "01130002439",
       "image": "https://i.pravatar.cc/150?img=19",
       "status": "pending",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "verified_at": "2026-01-10 10:20:00",
       "created_at": "2026-01-02 09:10:00",
       "orders_count": 61
@@ -585,7 +687,10 @@
       "phone": "01130002710",
       "image": "https://i.pravatar.cc/150?img=20",
       "status": "active",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "verified_at": "2026-02-11 10:21:00",
       "created_at": "2026-02-03 09:11:00",
       "orders_count": 87
@@ -598,7 +703,10 @@
       "price": 85,
       "image": "https://picsum.photos/seed/charlotte-product-1/300/300",
       "type": "sweets",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "category": "Desserts",
       "description": "Chocolate Truffle Box baked fresh in the Cairo kitchen."
     },
@@ -608,7 +716,10 @@
       "price": 110,
       "image": "https://picsum.photos/seed/charlotte-product-2/300/300",
       "type": "sweets",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "category": "Desserts",
       "description": "Pistachio Baklava baked fresh in the Alexandria kitchen."
     },
@@ -618,7 +729,10 @@
       "price": 135,
       "image": "https://picsum.photos/seed/charlotte-product-3/300/300",
       "type": "cake",
-      "branch": "Charlotte Sweets - Damietta 4",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Damietta 4"
+      },
       "category": "Desserts",
       "description": "Red Velvet Cake baked fresh in the Tanta kitchen."
     },
@@ -628,7 +742,10 @@
       "price": 160,
       "image": "https://picsum.photos/seed/charlotte-product-4/300/300",
       "type": "sweets",
-      "branch": "Charlotte Sweets - Zagazig 5",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Zagazig 5"
+      },
       "category": "Desserts",
       "description": "Almond Croissant baked fresh in the Damietta kitchen."
     },
@@ -638,7 +755,10 @@
       "price": 185,
       "image": "https://picsum.photos/seed/charlotte-product-5/300/300",
       "type": "sweets",
-      "branch": "Charlotte Sweets - Mansoura 6",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Mansoura 6"
+      },
       "category": "Desserts",
       "description": "Date Maamoul baked fresh in the Zagazig kitchen."
     },
@@ -648,7 +768,10 @@
       "price": 210,
       "image": "https://picsum.photos/seed/charlotte-product-6/300/300",
       "type": "cake",
-      "branch": "Charlotte Sweets - Cairo 7",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 7"
+      },
       "category": "Desserts",
       "description": "Hazelnut Praline baked fresh in the Mansoura kitchen."
     },
@@ -658,7 +781,10 @@
       "price": 235,
       "image": "https://picsum.photos/seed/charlotte-product-7/300/300",
       "type": "sweets",
-      "branch": "Charlotte Sweets - Alexandria 8",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 8"
+      },
       "category": "Desserts",
       "description": "Cheesecake Slice baked fresh in the Cairo kitchen."
     },
@@ -668,7 +794,10 @@
       "price": 260,
       "image": "https://picsum.photos/seed/charlotte-product-8/300/300",
       "type": "sweets",
-      "branch": "Charlotte Sweets - Cairo 1",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 1"
+      },
       "category": "Desserts",
       "description": "Macaron Set baked fresh in the Alexandria kitchen."
     },
@@ -678,7 +807,10 @@
       "price": 285,
       "image": "https://picsum.photos/seed/charlotte-product-9/300/300",
       "type": "cake",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "category": "Desserts",
       "description": "Honey Cake baked fresh in the Tanta kitchen."
     },
@@ -688,7 +820,10 @@
       "price": 310,
       "image": "https://picsum.photos/seed/charlotte-product-10/300/300",
       "type": "sweets",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "category": "Desserts",
       "description": "Walnut Brownie baked fresh in the Damietta kitchen."
     },
@@ -698,7 +833,10 @@
       "price": 335,
       "image": "https://picsum.photos/seed/charlotte-product-11/300/300",
       "type": "sweets",
-      "branch": "Charlotte Sweets - Damietta 4",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Damietta 4"
+      },
       "category": "Desserts",
       "description": "Kunafa Roll baked fresh in the Zagazig kitchen."
     },
@@ -708,7 +846,10 @@
       "price": 360,
       "image": "https://picsum.photos/seed/charlotte-product-12/300/300",
       "type": "cake",
-      "branch": "Charlotte Sweets - Zagazig 5",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Zagazig 5"
+      },
       "category": "Desserts",
       "description": "Cinnamon Roll baked fresh in the Mansoura kitchen."
     }
@@ -720,7 +861,10 @@
       "price": 190,
       "image": "https://picsum.photos/seed/charlotte-flower-1/300/300",
       "type": "bouquet",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "description": "Fresh red rose bouquet arranged the same day."
     },
     {
@@ -729,7 +873,10 @@
       "price": 230,
       "image": "https://picsum.photos/seed/charlotte-flower-2/300/300",
       "type": "box",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "description": "Fresh white lily arrangement arranged the same day."
     },
     {
@@ -738,7 +885,10 @@
       "price": 270,
       "image": "https://picsum.photos/seed/charlotte-flower-3/300/300",
       "type": "bouquet",
-      "branch": "Charlotte Sweets - Damietta 4",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Damietta 4"
+      },
       "description": "Fresh mixed tulip box arranged the same day."
     },
     {
@@ -747,7 +897,10 @@
       "price": 310,
       "image": "https://picsum.photos/seed/charlotte-flower-4/300/300",
       "type": "box",
-      "branch": "Charlotte Sweets - Zagazig 5",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Zagazig 5"
+      },
       "description": "Fresh sunflower bunch arranged the same day."
     },
     {
@@ -756,7 +909,10 @@
       "price": 350,
       "image": "https://picsum.photos/seed/charlotte-flower-5/300/300",
       "type": "bouquet",
-      "branch": "Charlotte Sweets - Mansoura 6",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Mansoura 6"
+      },
       "description": "Fresh orchid pot arranged the same day."
     },
     {
@@ -765,7 +921,10 @@
       "price": 390,
       "image": "https://picsum.photos/seed/charlotte-flower-6/300/300",
       "type": "box",
-      "branch": "Charlotte Sweets - Cairo 7",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 7"
+      },
       "description": "Fresh peony basket arranged the same day."
     },
     {
@@ -774,7 +933,10 @@
       "price": 430,
       "image": "https://picsum.photos/seed/charlotte-flower-7/300/300",
       "type": "bouquet",
-      "branch": "Charlotte Sweets - Alexandria 8",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 8"
+      },
       "description": "Fresh jasmine wreath arranged the same day."
     },
     {
@@ -783,7 +945,10 @@
       "price": 470,
       "image": "https://picsum.photos/seed/charlotte-flower-8/300/300",
       "type": "box",
-      "branch": "Charlotte Sweets - Cairo 1",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 1"
+      },
       "description": "Fresh pink rose cube arranged the same day."
     }
   ],
@@ -880,7 +1045,10 @@
       "created_at": "2026-12-02 02:11:00",
       "status": "new",
       "customer_name": "Mona Mostafa",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "payment_method": "cash",
       "address": "21 Talaat Harb St, Cairo",
       "phone": "01240000313",
@@ -908,7 +1076,10 @@
       "created_at": "2026-12-03 03:12:00",
       "status": "new",
       "customer_name": "Youssef Sherif",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "payment_method": "card",
       "address": "22 Corniche Rd, Alexandria",
       "phone": "01240000626",
@@ -936,7 +1107,10 @@
       "created_at": "2026-12-04 04:13:00",
       "status": "new",
       "customer_name": "Salma Kamal",
-      "branch": "Charlotte Sweets - Damietta 4",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Damietta 4"
+      },
       "payment_method": "cash",
       "address": "23 El Geish St, Tanta",
       "phone": "01240000939",
@@ -964,7 +1138,10 @@
       "created_at": "2026-12-05 05:14:00",
       "status": "new",
       "customer_name": "Karim Fouad",
-      "branch": "Charlotte Sweets - Zagazig 5",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Zagazig 5"
+      },
       "payment_method": "card",
       "address": "24 Port Said St, Damietta",
       "phone": "01240001252",
@@ -992,7 +1169,10 @@
       "created_at": "2026-12-06 06:15:00",
       "status": "new",
       "customer_name": "Nour Rashad",
-      "branch": "Charlotte Sweets - Mansoura 6",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Mansoura 6"
+      },
       "payment_method": "cash",
       "address": "25 Said Zaghloul St, Zagazig",
       "phone": "01240001565",
@@ -1020,7 +1200,10 @@
       "created_at": "2026-12-07 07:16:00",
       "status": "new",
       "customer_name": "Hassan Zaki",
-      "branch": "Charlotte Sweets - Cairo 7",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 7"
+      },
       "payment_method": "card",
       "address": "26 El Gomhoria St, Mansoura",
       "phone": "01240001878",
@@ -1048,7 +1231,10 @@
       "created_at": "2026-12-08 08:17:00",
       "status": "new",
       "customer_name": "Aya Nabil",
-      "branch": "Charlotte Sweets - Alexandria 8",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 8"
+      },
       "payment_method": "cash",
       "address": "27 Talaat Harb St, Cairo",
       "phone": "01240002191",
@@ -1076,7 +1262,10 @@
       "created_at": "2026-12-09 09:18:00",
       "status": "new",
       "customer_name": "Omar Samir",
-      "branch": "Charlotte Sweets - Cairo 1",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 1"
+      },
       "payment_method": "card",
       "address": "28 Corniche Rd, Alexandria",
       "phone": "01240002504",
@@ -1104,7 +1293,10 @@
       "created_at": "2026-12-10 01:10:00",
       "status": "new",
       "customer_name": "Dina Fathy",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "payment_method": "cash",
       "address": "29 El Geish St, Tanta",
       "phone": "01240002817",
@@ -1132,7 +1324,10 @@
       "created_at": "2026-12-11 02:11:00",
       "status": "new",
       "customer_name": "Tarek Ibrahim",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "payment_method": "card",
       "address": "30 Port Said St, Damietta",
       "phone": "01240003130",
@@ -1160,7 +1355,10 @@
       "created_at": "2026-12-12 03:12:00",
       "status": "new",
       "customer_name": "Hana Salah",
-      "branch": "Charlotte Sweets - Damietta 4",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Damietta 4"
+      },
       "payment_method": "cash",
       "address": "31 Said Zaghloul St, Zagazig",
       "phone": "01240003443",
@@ -1190,7 +1388,10 @@
       "created_at": "2026-12-02 02:11:00",
       "status": "completed",
       "customer_name": "Mona Mostafa",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "payment_method": "cash",
       "address": "21 Talaat Harb St, Cairo",
       "phone": "01240000313",
@@ -1218,7 +1419,10 @@
       "created_at": "2026-12-03 03:12:00",
       "status": "completed",
       "customer_name": "Youssef Sherif",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "payment_method": "card",
       "address": "22 Corniche Rd, Alexandria",
       "phone": "01240000626",
@@ -1246,7 +1450,10 @@
       "created_at": "2026-12-04 04:13:00",
       "status": "completed",
       "customer_name": "Salma Kamal",
-      "branch": "Charlotte Sweets - Damietta 4",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Damietta 4"
+      },
       "payment_method": "cash",
       "address": "23 El Geish St, Tanta",
       "phone": "01240000939",
@@ -1274,7 +1481,10 @@
       "created_at": "2026-12-05 05:14:00",
       "status": "completed",
       "customer_name": "Karim Fouad",
-      "branch": "Charlotte Sweets - Zagazig 5",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Zagazig 5"
+      },
       "payment_method": "card",
       "address": "24 Port Said St, Damietta",
       "phone": "01240001252",
@@ -1302,7 +1512,10 @@
       "created_at": "2026-12-06 06:15:00",
       "status": "completed",
       "customer_name": "Nour Rashad",
-      "branch": "Charlotte Sweets - Mansoura 6",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Mansoura 6"
+      },
       "payment_method": "cash",
       "address": "25 Said Zaghloul St, Zagazig",
       "phone": "01240001565",
@@ -1330,7 +1543,10 @@
       "created_at": "2026-12-07 07:16:00",
       "status": "completed",
       "customer_name": "Hassan Zaki",
-      "branch": "Charlotte Sweets - Cairo 7",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 7"
+      },
       "payment_method": "card",
       "address": "26 El Gomhoria St, Mansoura",
       "phone": "01240001878",
@@ -1358,7 +1574,10 @@
       "created_at": "2026-12-08 08:17:00",
       "status": "completed",
       "customer_name": "Aya Nabil",
-      "branch": "Charlotte Sweets - Alexandria 8",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 8"
+      },
       "payment_method": "cash",
       "address": "27 Talaat Harb St, Cairo",
       "phone": "01240002191",
@@ -1386,7 +1605,10 @@
       "created_at": "2026-12-09 09:18:00",
       "status": "completed",
       "customer_name": "Omar Samir",
-      "branch": "Charlotte Sweets - Cairo 1",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 1"
+      },
       "payment_method": "card",
       "address": "28 Corniche Rd, Alexandria",
       "phone": "01240002504",
@@ -1414,7 +1636,10 @@
       "created_at": "2026-12-10 01:10:00",
       "status": "completed",
       "customer_name": "Dina Fathy",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "payment_method": "cash",
       "address": "29 El Geish St, Tanta",
       "phone": "01240002817",
@@ -1444,7 +1669,10 @@
       "created_at": "2026-12-02 02:11:00",
       "status": "pending",
       "customer_name": "Mona Mostafa",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "payment_method": "cash",
       "address": "21 Talaat Harb St, Cairo",
       "phone": "01240000313",
@@ -1472,7 +1700,10 @@
       "created_at": "2026-12-03 03:12:00",
       "status": "pending",
       "customer_name": "Youssef Sherif",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "payment_method": "card",
       "address": "22 Corniche Rd, Alexandria",
       "phone": "01240000626",
@@ -1500,7 +1731,10 @@
       "created_at": "2026-12-04 04:13:00",
       "status": "pending",
       "customer_name": "Salma Kamal",
-      "branch": "Charlotte Sweets - Damietta 4",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Damietta 4"
+      },
       "payment_method": "cash",
       "address": "23 El Geish St, Tanta",
       "phone": "01240000939",
@@ -1528,7 +1762,10 @@
       "created_at": "2026-12-05 05:14:00",
       "status": "pending",
       "customer_name": "Karim Fouad",
-      "branch": "Charlotte Sweets - Zagazig 5",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Zagazig 5"
+      },
       "payment_method": "card",
       "address": "24 Port Said St, Damietta",
       "phone": "01240001252",
@@ -1556,7 +1793,10 @@
       "created_at": "2026-12-06 06:15:00",
       "status": "pending",
       "customer_name": "Nour Rashad",
-      "branch": "Charlotte Sweets - Mansoura 6",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Mansoura 6"
+      },
       "payment_method": "cash",
       "address": "25 Said Zaghloul St, Zagazig",
       "phone": "01240001565",
@@ -1584,7 +1824,10 @@
       "created_at": "2026-12-07 07:16:00",
       "status": "pending",
       "customer_name": "Hassan Zaki",
-      "branch": "Charlotte Sweets - Cairo 7",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 7"
+      },
       "payment_method": "card",
       "address": "26 El Gomhoria St, Mansoura",
       "phone": "01240001878",
@@ -1612,7 +1855,10 @@
       "created_at": "2026-12-08 08:17:00",
       "status": "pending",
       "customer_name": "Aya Nabil",
-      "branch": "Charlotte Sweets - Alexandria 8",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 8"
+      },
       "payment_method": "cash",
       "address": "27 Talaat Harb St, Cairo",
       "phone": "01240002191",
@@ -1640,7 +1886,10 @@
       "created_at": "2026-12-09 09:18:00",
       "status": "pending",
       "customer_name": "Omar Samir",
-      "branch": "Charlotte Sweets - Cairo 1",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 1"
+      },
       "payment_method": "card",
       "address": "28 Corniche Rd, Alexandria",
       "phone": "01240002504",
@@ -1668,7 +1917,10 @@
       "created_at": "2026-12-10 01:10:00",
       "status": "pending",
       "customer_name": "Dina Fathy",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "payment_method": "cash",
       "address": "29 El Geish St, Tanta",
       "phone": "01240002817",
@@ -1696,7 +1948,10 @@
       "created_at": "2026-12-11 02:11:00",
       "status": "pending",
       "customer_name": "Tarek Ibrahim",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "payment_method": "card",
       "address": "30 Port Said St, Damietta",
       "phone": "01240003130",
@@ -1724,7 +1979,10 @@
       "created_at": "2026-12-12 03:12:00",
       "status": "pending",
       "customer_name": "Hana Salah",
-      "branch": "Charlotte Sweets - Damietta 4",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Damietta 4"
+      },
       "payment_method": "cash",
       "address": "31 Said Zaghloul St, Zagazig",
       "phone": "01240003443",
@@ -1752,7 +2010,10 @@
       "created_at": "2026-12-13 04:13:00",
       "status": "pending",
       "customer_name": "Ahmed Adel",
-      "branch": "Charlotte Sweets - Zagazig 5",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Zagazig 5"
+      },
       "payment_method": "card",
       "address": "32 El Gomhoria St, Mansoura",
       "phone": "01240003756",
@@ -1782,7 +2043,10 @@
       "created_at": "2026-12-02 02:11:00",
       "status": "delivered",
       "customer_name": "Mona Mostafa",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "payment_method": "cash",
       "address": "21 Talaat Harb St, Cairo",
       "phone": "01240000313",
@@ -1810,7 +2074,10 @@
       "created_at": "2026-12-03 03:12:00",
       "status": "delivered",
       "customer_name": "Youssef Sherif",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "payment_method": "card",
       "address": "22 Corniche Rd, Alexandria",
       "phone": "01240000626",
@@ -1838,7 +2105,10 @@
       "created_at": "2026-12-04 04:13:00",
       "status": "delivered",
       "customer_name": "Salma Kamal",
-      "branch": "Charlotte Sweets - Damietta 4",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Damietta 4"
+      },
       "payment_method": "cash",
       "address": "23 El Geish St, Tanta",
       "phone": "01240000939",
@@ -1866,7 +2136,10 @@
       "created_at": "2026-12-05 05:14:00",
       "status": "delivered",
       "customer_name": "Karim Fouad",
-      "branch": "Charlotte Sweets - Zagazig 5",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Zagazig 5"
+      },
       "payment_method": "card",
       "address": "24 Port Said St, Damietta",
       "phone": "01240001252",
@@ -1894,7 +2167,10 @@
       "created_at": "2026-12-06 06:15:00",
       "status": "delivered",
       "customer_name": "Nour Rashad",
-      "branch": "Charlotte Sweets - Mansoura 6",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Mansoura 6"
+      },
       "payment_method": "cash",
       "address": "25 Said Zaghloul St, Zagazig",
       "phone": "01240001565",
@@ -1922,7 +2198,10 @@
       "created_at": "2026-12-07 07:16:00",
       "status": "delivered",
       "customer_name": "Hassan Zaki",
-      "branch": "Charlotte Sweets - Cairo 7",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 7"
+      },
       "payment_method": "card",
       "address": "26 El Gomhoria St, Mansoura",
       "phone": "01240001878",
@@ -1950,7 +2229,10 @@
       "created_at": "2026-12-08 08:17:00",
       "status": "delivered",
       "customer_name": "Aya Nabil",
-      "branch": "Charlotte Sweets - Alexandria 8",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 8"
+      },
       "payment_method": "cash",
       "address": "27 Talaat Harb St, Cairo",
       "phone": "01240002191",
@@ -1978,7 +2260,10 @@
       "created_at": "2026-12-09 09:18:00",
       "status": "delivered",
       "customer_name": "Omar Samir",
-      "branch": "Charlotte Sweets - Cairo 1",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 1"
+      },
       "payment_method": "card",
       "address": "28 Corniche Rd, Alexandria",
       "phone": "01240002504",
@@ -2006,7 +2291,10 @@
       "created_at": "2026-12-10 01:10:00",
       "status": "delivered",
       "customer_name": "Dina Fathy",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "payment_method": "cash",
       "address": "29 El Geish St, Tanta",
       "phone": "01240002817",
@@ -2034,7 +2322,10 @@
       "created_at": "2026-12-11 02:11:00",
       "status": "delivered",
       "customer_name": "Tarek Ibrahim",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "payment_method": "card",
       "address": "30 Port Said St, Damietta",
       "phone": "01240003130",
@@ -2064,7 +2355,10 @@
       "created_at": "2026-12-02 02:11:00",
       "status": "rejected",
       "customer_name": "Mona Mostafa",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "payment_method": "cash",
       "address": "21 Talaat Harb St, Cairo",
       "phone": "01240000313",
@@ -2092,7 +2386,10 @@
       "created_at": "2026-12-03 03:12:00",
       "status": "rejected",
       "customer_name": "Youssef Sherif",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "payment_method": "card",
       "address": "22 Corniche Rd, Alexandria",
       "phone": "01240000626",
@@ -2120,7 +2417,10 @@
       "created_at": "2026-12-04 04:13:00",
       "status": "rejected",
       "customer_name": "Salma Kamal",
-      "branch": "Charlotte Sweets - Damietta 4",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Damietta 4"
+      },
       "payment_method": "cash",
       "address": "23 El Geish St, Tanta",
       "phone": "01240000939",
@@ -2148,7 +2448,10 @@
       "created_at": "2026-12-05 05:14:00",
       "status": "rejected",
       "customer_name": "Karim Fouad",
-      "branch": "Charlotte Sweets - Zagazig 5",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Zagazig 5"
+      },
       "payment_method": "card",
       "address": "24 Port Said St, Damietta",
       "phone": "01240001252",
@@ -2176,7 +2479,10 @@
       "created_at": "2026-12-06 06:15:00",
       "status": "rejected",
       "customer_name": "Nour Rashad",
-      "branch": "Charlotte Sweets - Mansoura 6",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Mansoura 6"
+      },
       "payment_method": "cash",
       "address": "25 Said Zaghloul St, Zagazig",
       "phone": "01240001565",
@@ -2204,7 +2510,10 @@
       "created_at": "2026-12-07 07:16:00",
       "status": "rejected",
       "customer_name": "Hassan Zaki",
-      "branch": "Charlotte Sweets - Cairo 7",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 7"
+      },
       "payment_method": "card",
       "address": "26 El Gomhoria St, Mansoura",
       "phone": "01240001878",
@@ -2232,7 +2541,10 @@
       "created_at": "2026-12-08 08:17:00",
       "status": "rejected",
       "customer_name": "Aya Nabil",
-      "branch": "Charlotte Sweets - Alexandria 8",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 8"
+      },
       "payment_method": "cash",
       "address": "27 Talaat Harb St, Cairo",
       "phone": "01240002191",
@@ -2262,7 +2574,10 @@
       "created_at": "2026-12-02 02:11:00",
       "status": "returned",
       "customer_name": "Mona Mostafa",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "payment_method": "cash",
       "address": "21 Talaat Harb St, Cairo",
       "phone": "01240000313",
@@ -2290,7 +2605,10 @@
       "created_at": "2026-12-03 03:12:00",
       "status": "returned",
       "customer_name": "Youssef Sherif",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "payment_method": "card",
       "address": "22 Corniche Rd, Alexandria",
       "phone": "01240000626",
@@ -2318,7 +2636,10 @@
       "created_at": "2026-12-04 04:13:00",
       "status": "returned",
       "customer_name": "Salma Kamal",
-      "branch": "Charlotte Sweets - Damietta 4",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Damietta 4"
+      },
       "payment_method": "cash",
       "address": "23 El Geish St, Tanta",
       "phone": "01240000939",
@@ -2346,7 +2667,10 @@
       "created_at": "2026-12-05 05:14:00",
       "status": "returned",
       "customer_name": "Karim Fouad",
-      "branch": "Charlotte Sweets - Zagazig 5",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Zagazig 5"
+      },
       "payment_method": "card",
       "address": "24 Port Said St, Damietta",
       "phone": "01240001252",
@@ -2374,7 +2698,10 @@
       "created_at": "2026-12-06 06:15:00",
       "status": "returned",
       "customer_name": "Nour Rashad",
-      "branch": "Charlotte Sweets - Mansoura 6",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Mansoura 6"
+      },
       "payment_method": "cash",
       "address": "25 Said Zaghloul St, Zagazig",
       "phone": "01240001565",
@@ -2402,7 +2729,10 @@
       "created_at": "2026-12-07 07:16:00",
       "status": "returned",
       "customer_name": "Hassan Zaki",
-      "branch": "Charlotte Sweets - Cairo 7",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 7"
+      },
       "payment_method": "card",
       "address": "26 El Gomhoria St, Mansoura",
       "phone": "01240001878",
@@ -2432,7 +2762,10 @@
       "created_at": "2026-12-02 02:11:00",
       "status": "delivered",
       "customer_name": "Mona Mostafa",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "payment_method": "cash",
       "address": "21 Talaat Harb St, Cairo",
       "phone": "01240000313",
@@ -2460,7 +2793,10 @@
       "created_at": "2026-12-03 03:12:00",
       "status": "delivered",
       "customer_name": "Youssef Sherif",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "payment_method": "card",
       "address": "22 Corniche Rd, Alexandria",
       "phone": "01240000626",
@@ -2488,7 +2824,10 @@
       "created_at": "2026-12-04 04:13:00",
       "status": "delivered",
       "customer_name": "Salma Kamal",
-      "branch": "Charlotte Sweets - Damietta 4",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Damietta 4"
+      },
       "payment_method": "cash",
       "address": "23 El Geish St, Tanta",
       "phone": "01240000939",
@@ -2516,7 +2855,10 @@
       "created_at": "2026-12-05 05:14:00",
       "status": "delivered",
       "customer_name": "Karim Fouad",
-      "branch": "Charlotte Sweets - Zagazig 5",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Zagazig 5"
+      },
       "payment_method": "card",
       "address": "24 Port Said St, Damietta",
       "phone": "01240001252",
@@ -2544,7 +2886,10 @@
       "created_at": "2026-12-06 06:15:00",
       "status": "delivered",
       "customer_name": "Nour Rashad",
-      "branch": "Charlotte Sweets - Mansoura 6",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Mansoura 6"
+      },
       "payment_method": "cash",
       "address": "25 Said Zaghloul St, Zagazig",
       "phone": "01240001565",
@@ -2572,7 +2917,10 @@
       "created_at": "2026-12-07 07:16:00",
       "status": "delivered",
       "customer_name": "Hassan Zaki",
-      "branch": "Charlotte Sweets - Cairo 7",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 7"
+      },
       "payment_method": "card",
       "address": "26 El Gomhoria St, Mansoura",
       "phone": "01240001878",
@@ -2600,7 +2948,10 @@
       "created_at": "2026-12-08 08:17:00",
       "status": "delivered",
       "customer_name": "Aya Nabil",
-      "branch": "Charlotte Sweets - Alexandria 8",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 8"
+      },
       "payment_method": "cash",
       "address": "27 Talaat Harb St, Cairo",
       "phone": "01240002191",
@@ -2628,7 +2979,10 @@
       "created_at": "2026-12-09 09:18:00",
       "status": "delivered",
       "customer_name": "Omar Samir",
-      "branch": "Charlotte Sweets - Cairo 1",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 1"
+      },
       "payment_method": "card",
       "address": "28 Corniche Rd, Alexandria",
       "phone": "01240002504",
@@ -2656,7 +3010,10 @@
       "created_at": "2026-12-10 01:10:00",
       "status": "delivered",
       "customer_name": "Dina Fathy",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "payment_method": "cash",
       "address": "29 El Geish St, Tanta",
       "phone": "01240002817",
@@ -2684,7 +3041,10 @@
       "created_at": "2026-12-11 02:11:00",
       "status": "delivered",
       "customer_name": "Tarek Ibrahim",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "payment_method": "card",
       "address": "30 Port Said St, Damietta",
       "phone": "01240003130",
@@ -2712,7 +3072,10 @@
       "created_at": "2026-12-12 03:12:00",
       "status": "delivered",
       "customer_name": "Hana Salah",
-      "branch": "Charlotte Sweets - Damietta 4",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Damietta 4"
+      },
       "payment_method": "cash",
       "address": "31 Said Zaghloul St, Zagazig",
       "phone": "01240003443",
@@ -2740,7 +3103,10 @@
       "created_at": "2026-12-13 04:13:00",
       "status": "delivered",
       "customer_name": "Ahmed Adel",
-      "branch": "Charlotte Sweets - Zagazig 5",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Zagazig 5"
+      },
       "payment_method": "card",
       "address": "32 El Gomhoria St, Mansoura",
       "phone": "01240003756",
@@ -2770,7 +3136,10 @@
       "phone": "01130000271",
       "image": "https://i.pravatar.cc/150?img=11",
       "status": "active",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "verified_at": "2026-02-11 10:21:00",
       "created_at": "2026-02-02 09:11:00",
       "orders_count": 137
@@ -2783,7 +3152,10 @@
       "phone": "01130000542",
       "image": "https://i.pravatar.cc/150?img=12",
       "status": "active",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "verified_at": "2026-03-12 10:22:00",
       "created_at": "2026-03-03 09:12:00",
       "orders_count": 47
@@ -2796,7 +3168,10 @@
       "phone": "01130000813",
       "image": "https://i.pravatar.cc/150?img=13",
       "status": "pending",
-      "branch": "Charlotte Sweets - Damietta 4",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Damietta 4"
+      },
       "verified_at": "2026-04-13 10:23:00",
       "created_at": "2026-04-04 09:13:00",
       "orders_count": 91
@@ -2809,7 +3184,10 @@
       "phone": "01130001084",
       "image": "https://i.pravatar.cc/150?img=14",
       "status": "active",
-      "branch": "Charlotte Sweets - Zagazig 5",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Zagazig 5"
+      },
       "verified_at": "2026-05-14 10:24:00",
       "created_at": "2026-05-05 09:14:00",
       "orders_count": 53
@@ -2822,7 +3200,10 @@
       "phone": "01130001355",
       "image": "https://i.pravatar.cc/150?img=15",
       "status": "active",
-      "branch": "Charlotte Sweets - Mansoura 6",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Mansoura 6"
+      },
       "verified_at": "2026-06-15 10:25:00",
       "created_at": "2026-06-06 09:15:00",
       "orders_count": 171
@@ -2835,7 +3216,10 @@
       "phone": "01130001626",
       "image": "https://i.pravatar.cc/150?img=16",
       "status": "pending",
-      "branch": "Charlotte Sweets - Cairo 7",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 7"
+      },
       "verified_at": "2026-07-16 10:26:00",
       "created_at": "2026-07-07 09:16:00",
       "orders_count": 138
@@ -2848,7 +3232,10 @@
       "phone": "01130001897",
       "image": "https://i.pravatar.cc/150?img=17",
       "status": "active",
-      "branch": "Charlotte Sweets - Alexandria 8",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 8"
+      },
       "verified_at": "2026-08-17 10:27:00",
       "created_at": "2026-08-08 09:17:00",
       "orders_count": 45
@@ -2861,7 +3248,10 @@
       "phone": "01130002168",
       "image": "https://i.pravatar.cc/150?img=18",
       "status": "active",
-      "branch": "Charlotte Sweets - Cairo 1",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Cairo 1"
+      },
       "verified_at": "2026-09-18 10:28:00",
       "created_at": "2026-09-01 09:18:00",
       "orders_count": 174
@@ -2874,7 +3264,10 @@
       "phone": "01130002439",
       "image": "https://i.pravatar.cc/150?img=19",
       "status": "pending",
-      "branch": "Charlotte Sweets - Alexandria 2",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Alexandria 2"
+      },
       "verified_at": "2026-01-10 10:20:00",
       "created_at": "2026-01-02 09:10:00",
       "orders_count": 61
@@ -2887,7 +3280,10 @@
       "phone": "01130002710",
       "image": "https://i.pravatar.cc/150?img=20",
       "status": "active",
-      "branch": "Charlotte Sweets - Tanta 3",
+      "branch": {
+        "id": 1,
+        "name": "Charlotte Sweets - Tanta 3"
+      },
       "verified_at": "2026-02-11 10:21:00",
       "created_at": "2026-02-03 09:11:00",
       "orders_count": 87
@@ -3004,13 +3400,17 @@
   },
   "profile": {
     "id": 1,
-    "first_name": "Amr",
-    "last_name": "Maher",
+    "name": "Amr Maher",
     "email": "admin@charlotte.example.com",
     "phone": "01000000000",
     "image": "https://i.pravatar.cc/150?img=12",
     "role": "Admin",
-    "branch": "Charlotte Sweets - Cairo 1"
+    "branch": "Charlotte Sweets - Mansoura 1",
+    "admin": {
+      "id": 1,
+      "name": "Amr Maher",
+      "email": "admin@charlotte.example.com"
+    }
   },
   "pending-managers": {
     "key": "Manager",

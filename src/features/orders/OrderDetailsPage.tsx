@@ -15,6 +15,7 @@ import "leaflet/dist/leaflet.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import L from "leaflet";
 import PropTypes from "prop-types";
+import OrderDetailsView from "@/features/orders/components/OrderDetailsView";
 
 // Solve the Leaflet icon problem
 delete (L.Icon.Default.prototype as any)._getIconUrl;
@@ -487,33 +488,15 @@ function OrderDetails() {
     return <p>Order not found</p>;
   }
 
-  return (
-    <div dir="ltr" className="container order-details-container mt-4">
-      {renderOrderDetails()}
+  return <
+    OrderDetailsView
+      MapComponent={MapComponent}
+      displayField={displayField}
+      order={order}
+      renderOrderDetails={renderOrderDetails}
+    />
+  ;
 
-      {/* Delivery and Map Information */}
-      <div className="row">
-        <div className="col-md-12 px-2 mb-4">
-          <div className="card shadow">
-            <div className="card-body d-flex flex-column">
-              <h5 className="card-title">Delivery and Map Information</h5>
-              <ul className="list-group list-group-flush">
-                {displayField("Address Description", order.map_desc)}
-                {displayField("Additional Data", order.additional_data)}
-                {displayField("Product ID", order.product_id)}
-                {displayField("Rejection Cause", order.rejection_cause)}
-              </ul>
-              <MapComponent
-                latitude={order.latitude}
-                longitude={order.longitude}
-                map_desc={order.map_desc}
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
 }
 
 export default OrderDetails;

@@ -5,7 +5,6 @@ import { API_URL } from "@/lib/api";
 
 import axios from "axios";
 import { useEffect, useState } from "react";
-import "@/styles/StatisticsList.css";
 import "font-awesome/css/font-awesome.min.css"; // تأكد من استيراد Font Awesome
 
 function StatisticsList() {

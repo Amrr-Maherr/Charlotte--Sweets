@@ -1,7 +1,5 @@
 "use client";
 
-
-import "@/styles/OrderBox.css";
 import { motion } from "framer-motion";
 function OrderBox({ title, count, iconColor,icon }) {
   return (

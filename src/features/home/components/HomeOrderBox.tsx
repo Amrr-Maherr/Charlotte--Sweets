@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 
-import "@/styles/HomeOrderBox.css";
 import { motion } from "framer-motion";
 
 function OrderBox({ orderNumber, orderStatus, iconBg, icon, link }) {

@@ -4,7 +4,6 @@ import Link from "next/link";
 import { getAuthToken } from "@/lib/auth";
 import { API_URL } from "@/lib/api";
 
-import "@/styles/PendingRequests.css";
 import Delete from "@/assets/Group 12.png";
 import Acc from "@/assets/Group 13.png";
 import { useState, useEffect } from "react";
