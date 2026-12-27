@@ -1,0 +1,3087 @@
+{
+  "orders-stats": {
+    "completedOrders": 42,
+    "declinedOrders": 7,
+    "deliveredOrders": 96,
+    "newOrders": 18,
+    "pendingOrders": 12,
+    "returnedOrders": 5
+  },
+  "stats": {
+    "branches": 8,
+    "managers": 9,
+    "chefs": 8,
+    "sales": 8,
+    "deliveries": 10,
+    "products": 12
+  },
+  "percentages": {
+    "newOrdersPercentage": 18,
+    "completedOrdersPercentage": 42,
+    "pendingOrdersPercentage": 12,
+    "deliveredOrdersPercentage": 96,
+    "returnedOrdersPercentage": 5,
+    "declinedOrdersPercentage": 7
+  },
+  "branches": [
+    {
+      "id": 1,
+      "name": "Charlotte Sweets - Cairo 1",
+      "address": "11 Talaat Harb St, Cairo",
+      "manager": {
+        "id": 101,
+        "first_name": "Mona",
+        "last_name": "Ibrahim"
+      },
+      "phone": "01020000137",
+      "lat": 30.11,
+      "lng": 31.33,
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "name": "Charlotte Sweets - Alexandria 2",
+      "address": "12 Corniche Rd, Alexandria",
+      "manager": {
+        "id": 102,
+        "first_name": "Youssef",
+        "last_name": "Salah"
+      },
+      "phone": "01020000274",
+      "lat": 30.22,
+      "lng": 31.46,
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "name": "Charlotte Sweets - Tanta 3",
+      "address": "13 El Geish St, Tanta",
+      "manager": {
+        "id": 103,
+        "first_name": "Salma",
+        "last_name": "Adel"
+      },
+      "phone": "01020000411",
+      "lat": 30.33,
+      "lng": 31.59,
+      "status": "active"
+    },
+    {
+      "id": 4,
+      "name": "Charlotte Sweets - Damietta 4",
+      "address": "14 Port Said St, Damietta",
+      "manager": {
+        "id": 104,
+        "first_name": "Karim",
+        "last_name": "Mostafa"
+      },
+      "phone": "01020000548",
+      "lat": 30.44,
+      "lng": 31.72,
+      "status": "inactive"
+    },
+    {
+      "id": 5,
+      "name": "Charlotte Sweets - Zagazig 5",
+      "address": "15 Said Zaghloul St, Zagazig",
+      "manager": {
+        "id": 105,
+        "first_name": "Nour",
+        "last_name": "Sherif"
+      },
+      "phone": "01020000685",
+      "lat": 30.55,
+      "lng": 31.85,
+      "status": "active"
+    },
+    {
+      "id": 6,
+      "name": "Charlotte Sweets - Mansoura 6",
+      "address": "16 El Gomhoria St, Mansoura",
+      "manager": {
+        "id": 106,
+        "first_name": "Hassan",
+        "last_name": "Kamal"
+      },
+      "phone": "01020000822",
+      "lat": 30.66,
+      "lng": 31.98,
+      "status": "active"
+    },
+    {
+      "id": 7,
+      "name": "Charlotte Sweets - Cairo 7",
+      "address": "17 Talaat Harb St, Cairo",
+      "manager": {
+        "id": 107,
+        "first_name": "Aya",
+        "last_name": "Fouad"
+      },
+      "phone": "01020000959",
+      "lat": 30.77,
+      "lng": 32.11,
+      "status": "active"
+    },
+    {
+      "id": 8,
+      "name": "Charlotte Sweets - Alexandria 8",
+      "address": "18 Corniche Rd, Alexandria",
+      "manager": {
+        "id": 108,
+        "first_name": "Omar",
+        "last_name": "Rashad"
+      },
+      "phone": "01020001096",
+      "lat": 30.88,
+      "lng": 32.24,
+      "status": "inactive"
+    }
+  ],
+  "managers": [
+    {
+      "id": 1,
+      "first_name": "Mona",
+      "last_name": "Ibrahim",
+      "email": "mona.ibrahim1@example.com",
+      "phone": "01130000271",
+      "image": "https://i.pravatar.cc/150?img=11",
+      "status": "active",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "verified_at": "2026-02-11 10:21:00",
+      "created_at": "2026-02-02 09:11:00"
+    },
+    {
+      "id": 2,
+      "first_name": "Youssef",
+      "last_name": "Salah",
+      "email": "youssef.salah2@example.com",
+      "phone": "01130000542",
+      "image": "https://i.pravatar.cc/150?img=12",
+      "status": "active",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "verified_at": "2026-03-12 10:22:00",
+      "created_at": "2026-03-03 09:12:00"
+    },
+    {
+      "id": 3,
+      "first_name": "Salma",
+      "last_name": "Adel",
+      "email": "salma.adel3@example.com",
+      "phone": "01130000813",
+      "image": "https://i.pravatar.cc/150?img=13",
+      "status": "pending",
+      "branch": "Charlotte Sweets - Damietta 4",
+      "verified_at": "2026-04-13 10:23:00",
+      "created_at": "2026-04-04 09:13:00"
+    },
+    {
+      "id": 4,
+      "first_name": "Karim",
+      "last_name": "Mostafa",
+      "email": "karim.mostafa4@example.com",
+      "phone": "01130001084",
+      "image": "https://i.pravatar.cc/150?img=14",
+      "status": "active",
+      "branch": "Charlotte Sweets - Zagazig 5",
+      "verified_at": "2026-05-14 10:24:00",
+      "created_at": "2026-05-05 09:14:00"
+    },
+    {
+      "id": 5,
+      "first_name": "Nour",
+      "last_name": "Sherif",
+      "email": "nour.sherif5@example.com",
+      "phone": "01130001355",
+      "image": "https://i.pravatar.cc/150?img=15",
+      "status": "active",
+      "branch": "Charlotte Sweets - Mansoura 6",
+      "verified_at": "2026-06-15 10:25:00",
+      "created_at": "2026-06-06 09:15:00"
+    },
+    {
+      "id": 6,
+      "first_name": "Hassan",
+      "last_name": "Kamal",
+      "email": "hassan.kamal6@example.com",
+      "phone": "01130001626",
+      "image": "https://i.pravatar.cc/150?img=16",
+      "status": "pending",
+      "branch": "Charlotte Sweets - Cairo 7",
+      "verified_at": "2026-07-16 10:26:00",
+      "created_at": "2026-07-07 09:16:00"
+    },
+    {
+      "id": 7,
+      "first_name": "Aya",
+      "last_name": "Fouad",
+      "email": "aya.fouad7@example.com",
+      "phone": "01130001897",
+      "image": "https://i.pravatar.cc/150?img=17",
+      "status": "active",
+      "branch": "Charlotte Sweets - Alexandria 8",
+      "verified_at": "2026-08-17 10:27:00",
+      "created_at": "2026-08-08 09:17:00"
+    },
+    {
+      "id": 8,
+      "first_name": "Omar",
+      "last_name": "Rashad",
+      "email": "omar.rashad8@example.com",
+      "phone": "01130002168",
+      "image": "https://i.pravatar.cc/150?img=18",
+      "status": "active",
+      "branch": "Charlotte Sweets - Cairo 1",
+      "verified_at": "2026-09-18 10:28:00",
+      "created_at": "2026-09-01 09:18:00"
+    },
+    {
+      "id": 9,
+      "first_name": "Dina",
+      "last_name": "Zaki",
+      "email": "dina.zaki9@example.com",
+      "phone": "01130002439",
+      "image": "https://i.pravatar.cc/150?img=19",
+      "status": "pending",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "verified_at": "2026-01-10 10:20:00",
+      "created_at": "2026-01-02 09:10:00"
+    }
+  ],
+  "chefs": [
+    {
+      "id": 1,
+      "first_name": "Mona",
+      "last_name": "Ibrahim",
+      "email": "mona.ibrahim1@example.com",
+      "phone": "01130000271",
+      "image": "https://i.pravatar.cc/150?img=11",
+      "status": "active",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "verified_at": "2026-02-11 10:21:00",
+      "created_at": "2026-02-02 09:11:00",
+      "orders_count": 94
+    },
+    {
+      "id": 2,
+      "first_name": "Youssef",
+      "last_name": "Salah",
+      "email": "youssef.salah2@example.com",
+      "phone": "01130000542",
+      "image": "https://i.pravatar.cc/150?img=12",
+      "status": "active",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "verified_at": "2026-03-12 10:22:00",
+      "created_at": "2026-03-03 09:12:00",
+      "orders_count": 50
+    },
+    {
+      "id": 3,
+      "first_name": "Salma",
+      "last_name": "Adel",
+      "email": "salma.adel3@example.com",
+      "phone": "01130000813",
+      "image": "https://i.pravatar.cc/150?img=13",
+      "status": "pending",
+      "branch": "Charlotte Sweets - Damietta 4",
+      "verified_at": "2026-04-13 10:23:00",
+      "created_at": "2026-04-04 09:13:00",
+      "orders_count": 113
+    },
+    {
+      "id": 4,
+      "first_name": "Karim",
+      "last_name": "Mostafa",
+      "email": "karim.mostafa4@example.com",
+      "phone": "01130001084",
+      "image": "https://i.pravatar.cc/150?img=14",
+      "status": "active",
+      "branch": "Charlotte Sweets - Zagazig 5",
+      "verified_at": "2026-05-14 10:24:00",
+      "created_at": "2026-05-05 09:14:00",
+      "orders_count": 178
+    },
+    {
+      "id": 5,
+      "first_name": "Nour",
+      "last_name": "Sherif",
+      "email": "nour.sherif5@example.com",
+      "phone": "01130001355",
+      "image": "https://i.pravatar.cc/150?img=15",
+      "status": "active",
+      "branch": "Charlotte Sweets - Mansoura 6",
+      "verified_at": "2026-06-15 10:25:00",
+      "created_at": "2026-06-06 09:15:00",
+      "orders_count": 24
+    },
+    {
+      "id": 6,
+      "first_name": "Hassan",
+      "last_name": "Kamal",
+      "email": "hassan.kamal6@example.com",
+      "phone": "01130001626",
+      "image": "https://i.pravatar.cc/150?img=16",
+      "status": "pending",
+      "branch": "Charlotte Sweets - Cairo 7",
+      "verified_at": "2026-07-16 10:26:00",
+      "created_at": "2026-07-07 09:16:00",
+      "orders_count": 30
+    },
+    {
+      "id": 7,
+      "first_name": "Aya",
+      "last_name": "Fouad",
+      "email": "aya.fouad7@example.com",
+      "phone": "01130001897",
+      "image": "https://i.pravatar.cc/150?img=17",
+      "status": "active",
+      "branch": "Charlotte Sweets - Alexandria 8",
+      "verified_at": "2026-08-17 10:27:00",
+      "created_at": "2026-08-08 09:17:00",
+      "orders_count": 149
+    },
+    {
+      "id": 8,
+      "first_name": "Omar",
+      "last_name": "Rashad",
+      "email": "omar.rashad8@example.com",
+      "phone": "01130002168",
+      "image": "https://i.pravatar.cc/150?img=18",
+      "status": "active",
+      "branch": "Charlotte Sweets - Cairo 1",
+      "verified_at": "2026-09-18 10:28:00",
+      "created_at": "2026-09-01 09:18:00",
+      "orders_count": 36
+    }
+  ],
+  "sales": [
+    {
+      "id": 1,
+      "first_name": "Mona",
+      "last_name": "Ibrahim",
+      "email": "mona.ibrahim1@example.com",
+      "phone": "01130000271",
+      "image": "https://i.pravatar.cc/150?img=11",
+      "status": "active",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "verified_at": "2026-02-11 10:21:00",
+      "created_at": "2026-02-02 09:11:00",
+      "total_sales": 115863
+    },
+    {
+      "id": 2,
+      "first_name": "Youssef",
+      "last_name": "Salah",
+      "email": "youssef.salah2@example.com",
+      "phone": "01130000542",
+      "image": "https://i.pravatar.cc/150?img=12",
+      "status": "active",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "verified_at": "2026-03-12 10:22:00",
+      "created_at": "2026-03-03 09:12:00",
+      "total_sales": 172774
+    },
+    {
+      "id": 3,
+      "first_name": "Salma",
+      "last_name": "Adel",
+      "email": "salma.adel3@example.com",
+      "phone": "01130000813",
+      "image": "https://i.pravatar.cc/150?img=13",
+      "status": "pending",
+      "branch": "Charlotte Sweets - Damietta 4",
+      "verified_at": "2026-04-13 10:23:00",
+      "created_at": "2026-04-04 09:13:00",
+      "total_sales": 35204
+    },
+    {
+      "id": 4,
+      "first_name": "Karim",
+      "last_name": "Mostafa",
+      "email": "karim.mostafa4@example.com",
+      "phone": "01130001084",
+      "image": "https://i.pravatar.cc/150?img=14",
+      "status": "active",
+      "branch": "Charlotte Sweets - Zagazig 5",
+      "verified_at": "2026-05-14 10:24:00",
+      "created_at": "2026-05-05 09:14:00",
+      "total_sales": 153021
+    },
+    {
+      "id": 5,
+      "first_name": "Nour",
+      "last_name": "Sherif",
+      "email": "nour.sherif5@example.com",
+      "phone": "01130001355",
+      "image": "https://i.pravatar.cc/150?img=15",
+      "status": "active",
+      "branch": "Charlotte Sweets - Mansoura 6",
+      "verified_at": "2026-06-15 10:25:00",
+      "created_at": "2026-06-06 09:15:00",
+      "total_sales": 76281
+    },
+    {
+      "id": 6,
+      "first_name": "Hassan",
+      "last_name": "Kamal",
+      "email": "hassan.kamal6@example.com",
+      "phone": "01130001626",
+      "image": "https://i.pravatar.cc/150?img=16",
+      "status": "pending",
+      "branch": "Charlotte Sweets - Cairo 7",
+      "verified_at": "2026-07-16 10:26:00",
+      "created_at": "2026-07-07 09:16:00",
+      "total_sales": 29829
+    },
+    {
+      "id": 7,
+      "first_name": "Aya",
+      "last_name": "Fouad",
+      "email": "aya.fouad7@example.com",
+      "phone": "01130001897",
+      "image": "https://i.pravatar.cc/150?img=17",
+      "status": "active",
+      "branch": "Charlotte Sweets - Alexandria 8",
+      "verified_at": "2026-08-17 10:27:00",
+      "created_at": "2026-08-08 09:17:00",
+      "total_sales": 42530
+    },
+    {
+      "id": 8,
+      "first_name": "Omar",
+      "last_name": "Rashad",
+      "email": "omar.rashad8@example.com",
+      "phone": "01130002168",
+      "image": "https://i.pravatar.cc/150?img=18",
+      "status": "active",
+      "branch": "Charlotte Sweets - Cairo 1",
+      "verified_at": "2026-09-18 10:28:00",
+      "created_at": "2026-09-01 09:18:00",
+      "total_sales": 133677
+    }
+  ],
+  "deliveries": [
+    {
+      "id": 1,
+      "first_name": "Mona",
+      "last_name": "Ibrahim",
+      "email": "mona.ibrahim1@example.com",
+      "phone": "01130000271",
+      "image": "https://i.pravatar.cc/150?img=11",
+      "status": "active",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "verified_at": "2026-02-11 10:21:00",
+      "created_at": "2026-02-02 09:11:00",
+      "orders_count": 137
+    },
+    {
+      "id": 2,
+      "first_name": "Youssef",
+      "last_name": "Salah",
+      "email": "youssef.salah2@example.com",
+      "phone": "01130000542",
+      "image": "https://i.pravatar.cc/150?img=12",
+      "status": "active",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "verified_at": "2026-03-12 10:22:00",
+      "created_at": "2026-03-03 09:12:00",
+      "orders_count": 47
+    },
+    {
+      "id": 3,
+      "first_name": "Salma",
+      "last_name": "Adel",
+      "email": "salma.adel3@example.com",
+      "phone": "01130000813",
+      "image": "https://i.pravatar.cc/150?img=13",
+      "status": "pending",
+      "branch": "Charlotte Sweets - Damietta 4",
+      "verified_at": "2026-04-13 10:23:00",
+      "created_at": "2026-04-04 09:13:00",
+      "orders_count": 91
+    },
+    {
+      "id": 4,
+      "first_name": "Karim",
+      "last_name": "Mostafa",
+      "email": "karim.mostafa4@example.com",
+      "phone": "01130001084",
+      "image": "https://i.pravatar.cc/150?img=14",
+      "status": "active",
+      "branch": "Charlotte Sweets - Zagazig 5",
+      "verified_at": "2026-05-14 10:24:00",
+      "created_at": "2026-05-05 09:14:00",
+      "orders_count": 53
+    },
+    {
+      "id": 5,
+      "first_name": "Nour",
+      "last_name": "Sherif",
+      "email": "nour.sherif5@example.com",
+      "phone": "01130001355",
+      "image": "https://i.pravatar.cc/150?img=15",
+      "status": "active",
+      "branch": "Charlotte Sweets - Mansoura 6",
+      "verified_at": "2026-06-15 10:25:00",
+      "created_at": "2026-06-06 09:15:00",
+      "orders_count": 171
+    },
+    {
+      "id": 6,
+      "first_name": "Hassan",
+      "last_name": "Kamal",
+      "email": "hassan.kamal6@example.com",
+      "phone": "01130001626",
+      "image": "https://i.pravatar.cc/150?img=16",
+      "status": "pending",
+      "branch": "Charlotte Sweets - Cairo 7",
+      "verified_at": "2026-07-16 10:26:00",
+      "created_at": "2026-07-07 09:16:00",
+      "orders_count": 138
+    },
+    {
+      "id": 7,
+      "first_name": "Aya",
+      "last_name": "Fouad",
+      "email": "aya.fouad7@example.com",
+      "phone": "01130001897",
+      "image": "https://i.pravatar.cc/150?img=17",
+      "status": "active",
+      "branch": "Charlotte Sweets - Alexandria 8",
+      "verified_at": "2026-08-17 10:27:00",
+      "created_at": "2026-08-08 09:17:00",
+      "orders_count": 45
+    },
+    {
+      "id": 8,
+      "first_name": "Omar",
+      "last_name": "Rashad",
+      "email": "omar.rashad8@example.com",
+      "phone": "01130002168",
+      "image": "https://i.pravatar.cc/150?img=18",
+      "status": "active",
+      "branch": "Charlotte Sweets - Cairo 1",
+      "verified_at": "2026-09-18 10:28:00",
+      "created_at": "2026-09-01 09:18:00",
+      "orders_count": 174
+    },
+    {
+      "id": 9,
+      "first_name": "Dina",
+      "last_name": "Zaki",
+      "email": "dina.zaki9@example.com",
+      "phone": "01130002439",
+      "image": "https://i.pravatar.cc/150?img=19",
+      "status": "pending",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "verified_at": "2026-01-10 10:20:00",
+      "created_at": "2026-01-02 09:10:00",
+      "orders_count": 61
+    },
+    {
+      "id": 10,
+      "first_name": "Tarek",
+      "last_name": "Nabil",
+      "email": "tarek.nabil10@example.com",
+      "phone": "01130002710",
+      "image": "https://i.pravatar.cc/150?img=20",
+      "status": "active",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "verified_at": "2026-02-11 10:21:00",
+      "created_at": "2026-02-03 09:11:00",
+      "orders_count": 87
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Chocolate Truffle Box",
+      "price": 85,
+      "image": "https://picsum.photos/seed/charlotte-product-1/300/300",
+      "type": "sweets",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "category": "Desserts",
+      "description": "Chocolate Truffle Box baked fresh in the Cairo kitchen."
+    },
+    {
+      "id": 2,
+      "name": "Pistachio Baklava",
+      "price": 110,
+      "image": "https://picsum.photos/seed/charlotte-product-2/300/300",
+      "type": "sweets",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "category": "Desserts",
+      "description": "Pistachio Baklava baked fresh in the Alexandria kitchen."
+    },
+    {
+      "id": 3,
+      "name": "Red Velvet Cake",
+      "price": 135,
+      "image": "https://picsum.photos/seed/charlotte-product-3/300/300",
+      "type": "cake",
+      "branch": "Charlotte Sweets - Damietta 4",
+      "category": "Desserts",
+      "description": "Red Velvet Cake baked fresh in the Tanta kitchen."
+    },
+    {
+      "id": 4,
+      "name": "Almond Croissant",
+      "price": 160,
+      "image": "https://picsum.photos/seed/charlotte-product-4/300/300",
+      "type": "sweets",
+      "branch": "Charlotte Sweets - Zagazig 5",
+      "category": "Desserts",
+      "description": "Almond Croissant baked fresh in the Damietta kitchen."
+    },
+    {
+      "id": 5,
+      "name": "Date Maamoul",
+      "price": 185,
+      "image": "https://picsum.photos/seed/charlotte-product-5/300/300",
+      "type": "sweets",
+      "branch": "Charlotte Sweets - Mansoura 6",
+      "category": "Desserts",
+      "description": "Date Maamoul baked fresh in the Zagazig kitchen."
+    },
+    {
+      "id": 6,
+      "name": "Hazelnut Praline",
+      "price": 210,
+      "image": "https://picsum.photos/seed/charlotte-product-6/300/300",
+      "type": "cake",
+      "branch": "Charlotte Sweets - Cairo 7",
+      "category": "Desserts",
+      "description": "Hazelnut Praline baked fresh in the Mansoura kitchen."
+    },
+    {
+      "id": 7,
+      "name": "Cheesecake Slice",
+      "price": 235,
+      "image": "https://picsum.photos/seed/charlotte-product-7/300/300",
+      "type": "sweets",
+      "branch": "Charlotte Sweets - Alexandria 8",
+      "category": "Desserts",
+      "description": "Cheesecake Slice baked fresh in the Cairo kitchen."
+    },
+    {
+      "id": 8,
+      "name": "Macaron Set",
+      "price": 260,
+      "image": "https://picsum.photos/seed/charlotte-product-8/300/300",
+      "type": "sweets",
+      "branch": "Charlotte Sweets - Cairo 1",
+      "category": "Desserts",
+      "description": "Macaron Set baked fresh in the Alexandria kitchen."
+    },
+    {
+      "id": 9,
+      "name": "Honey Cake",
+      "price": 285,
+      "image": "https://picsum.photos/seed/charlotte-product-9/300/300",
+      "type": "cake",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "category": "Desserts",
+      "description": "Honey Cake baked fresh in the Tanta kitchen."
+    },
+    {
+      "id": 10,
+      "name": "Walnut Brownie",
+      "price": 310,
+      "image": "https://picsum.photos/seed/charlotte-product-10/300/300",
+      "type": "sweets",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "category": "Desserts",
+      "description": "Walnut Brownie baked fresh in the Damietta kitchen."
+    },
+    {
+      "id": 11,
+      "name": "Kunafa Roll",
+      "price": 335,
+      "image": "https://picsum.photos/seed/charlotte-product-11/300/300",
+      "type": "sweets",
+      "branch": "Charlotte Sweets - Damietta 4",
+      "category": "Desserts",
+      "description": "Kunafa Roll baked fresh in the Zagazig kitchen."
+    },
+    {
+      "id": 12,
+      "name": "Cinnamon Roll",
+      "price": 360,
+      "image": "https://picsum.photos/seed/charlotte-product-12/300/300",
+      "type": "cake",
+      "branch": "Charlotte Sweets - Zagazig 5",
+      "category": "Desserts",
+      "description": "Cinnamon Roll baked fresh in the Mansoura kitchen."
+    }
+  ],
+  "flowers": [
+    {
+      "id": 1,
+      "name": "Red Rose Bouquet",
+      "price": 190,
+      "image": "https://picsum.photos/seed/charlotte-flower-1/300/300",
+      "type": "bouquet",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "description": "Fresh red rose bouquet arranged the same day."
+    },
+    {
+      "id": 2,
+      "name": "White Lily Arrangement",
+      "price": 230,
+      "image": "https://picsum.photos/seed/charlotte-flower-2/300/300",
+      "type": "box",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "description": "Fresh white lily arrangement arranged the same day."
+    },
+    {
+      "id": 3,
+      "name": "Mixed Tulip Box",
+      "price": 270,
+      "image": "https://picsum.photos/seed/charlotte-flower-3/300/300",
+      "type": "bouquet",
+      "branch": "Charlotte Sweets - Damietta 4",
+      "description": "Fresh mixed tulip box arranged the same day."
+    },
+    {
+      "id": 4,
+      "name": "Sunflower Bunch",
+      "price": 310,
+      "image": "https://picsum.photos/seed/charlotte-flower-4/300/300",
+      "type": "box",
+      "branch": "Charlotte Sweets - Zagazig 5",
+      "description": "Fresh sunflower bunch arranged the same day."
+    },
+    {
+      "id": 5,
+      "name": "Orchid Pot",
+      "price": 350,
+      "image": "https://picsum.photos/seed/charlotte-flower-5/300/300",
+      "type": "bouquet",
+      "branch": "Charlotte Sweets - Mansoura 6",
+      "description": "Fresh orchid pot arranged the same day."
+    },
+    {
+      "id": 6,
+      "name": "Peony Basket",
+      "price": 390,
+      "image": "https://picsum.photos/seed/charlotte-flower-6/300/300",
+      "type": "box",
+      "branch": "Charlotte Sweets - Cairo 7",
+      "description": "Fresh peony basket arranged the same day."
+    },
+    {
+      "id": 7,
+      "name": "Jasmine Wreath",
+      "price": 430,
+      "image": "https://picsum.photos/seed/charlotte-flower-7/300/300",
+      "type": "bouquet",
+      "branch": "Charlotte Sweets - Alexandria 8",
+      "description": "Fresh jasmine wreath arranged the same day."
+    },
+    {
+      "id": 8,
+      "name": "Pink Rose Cube",
+      "price": 470,
+      "image": "https://picsum.photos/seed/charlotte-flower-8/300/300",
+      "type": "box",
+      "branch": "Charlotte Sweets - Cairo 1",
+      "description": "Fresh pink rose cube arranged the same day."
+    }
+  ],
+  "specializations": [
+    {
+      "id": 1,
+      "name": "Birthday Cakes",
+      "description": "Birthday Cakes made to order for branches and events.",
+      "image": "https://picsum.photos/seed/charlotte-spec-1/300/300"
+    },
+    {
+      "id": 2,
+      "name": "Wedding Desserts",
+      "description": "Wedding Desserts made to order for branches and events.",
+      "image": "https://picsum.photos/seed/charlotte-spec-2/300/300"
+    },
+    {
+      "id": 3,
+      "name": "Corporate Gifting",
+      "description": "Corporate Gifting made to order for branches and events.",
+      "image": "https://picsum.photos/seed/charlotte-spec-3/300/300"
+    },
+    {
+      "id": 4,
+      "name": "Ramadan Boxes",
+      "description": "Ramadan Boxes made to order for branches and events.",
+      "image": "https://picsum.photos/seed/charlotte-spec-4/300/300"
+    },
+    {
+      "id": 5,
+      "name": "Flower Arrangements",
+      "description": "Flower Arrangements made to order for branches and events.",
+      "image": "https://picsum.photos/seed/charlotte-spec-5/300/300"
+    },
+    {
+      "id": 6,
+      "name": "Chocolate Towers",
+      "description": "Chocolate Towers made to order for branches and events.",
+      "image": "https://picsum.photos/seed/charlotte-spec-6/300/300"
+    }
+  ],
+  "banners": [
+    {
+      "id": 1,
+      "title": "Ramadan Special",
+      "image": "https://picsum.photos/seed/charlotte-banner-1/800/300",
+      "description": "Dates, kunafa and gift boxes for the whole month.",
+      "link": "https://charlotte.example.com",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "title": "Spring Flowers",
+      "image": "https://picsum.photos/seed/charlotte-banner-2/800/300",
+      "description": "New bouquet collection in every branch.",
+      "link": "https://charlotte.example.com",
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "title": "Chocolate Week",
+      "image": "https://picsum.photos/seed/charlotte-banner-3/800/300",
+      "description": "20% off all praline boxes.",
+      "link": "https://charlotte.example.com",
+      "status": "active"
+    },
+    {
+      "id": 4,
+      "title": "Wedding Season",
+      "image": "https://picsum.photos/seed/charlotte-banner-4/800/300",
+      "description": "Tiered cakes and dessert tables to order.",
+      "link": "https://charlotte.example.com",
+      "status": "active"
+    },
+    {
+      "id": 5,
+      "title": "Morning Pastry",
+      "image": "https://picsum.photos/seed/charlotte-banner-5/800/300",
+      "description": "Fresh croissants out of the oven at 7am.",
+      "link": "https://charlotte.example.com",
+      "status": "active"
+    }
+  ],
+  "requests": {
+    "sales": 2,
+    "managers": 3
+  },
+  "new-orders": [
+    {
+      "id": 1001,
+      "order_type": "flower",
+      "total_price": 217,
+      "delivery_date": "2026-12-02 11:00",
+      "created_at": "2026-12-02 02:11:00",
+      "status": "new",
+      "customer_name": "Mona Mostafa",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "payment_method": "cash",
+      "address": "21 Talaat Harb St, Cairo",
+      "phone": "01240000313",
+      "lat": 30.1,
+      "lng": 31.29,
+      "map_desc": "Delivery to Cairo",
+      "items": [
+        {
+          "name": "Pistachio Baklava",
+          "quantity": 2,
+          "price": 110
+        },
+        {
+          "name": "White Lily Arrangement",
+          "quantity": 1,
+          "price": 230
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "order_type": "sweets",
+      "total_price": 254,
+      "delivery_date": "2026-12-03 12:00",
+      "created_at": "2026-12-03 03:12:00",
+      "status": "new",
+      "customer_name": "Youssef Sherif",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "payment_method": "card",
+      "address": "22 Corniche Rd, Alexandria",
+      "phone": "01240000626",
+      "lat": 30.15,
+      "lng": 31.33,
+      "map_desc": "Delivery to Alexandria",
+      "items": [
+        {
+          "name": "Red Velvet Cake",
+          "quantity": 3,
+          "price": 135
+        },
+        {
+          "name": "Mixed Tulip Box",
+          "quantity": 1,
+          "price": 270
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "order_type": "cake",
+      "total_price": 291,
+      "delivery_date": "2026-12-04 13:00",
+      "created_at": "2026-12-04 04:13:00",
+      "status": "new",
+      "customer_name": "Salma Kamal",
+      "branch": "Charlotte Sweets - Damietta 4",
+      "payment_method": "cash",
+      "address": "23 El Geish St, Tanta",
+      "phone": "01240000939",
+      "lat": 30.2,
+      "lng": 31.37,
+      "map_desc": "Delivery to Tanta",
+      "items": [
+        {
+          "name": "Almond Croissant",
+          "quantity": 1,
+          "price": 160
+        },
+        {
+          "name": "Sunflower Bunch",
+          "quantity": 1,
+          "price": 310
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "order_type": "flower",
+      "total_price": 328,
+      "delivery_date": "2026-12-05 14:00",
+      "created_at": "2026-12-05 05:14:00",
+      "status": "new",
+      "customer_name": "Karim Fouad",
+      "branch": "Charlotte Sweets - Zagazig 5",
+      "payment_method": "card",
+      "address": "24 Port Said St, Damietta",
+      "phone": "01240001252",
+      "lat": 30.25,
+      "lng": 31.41,
+      "map_desc": "Delivery to Damietta",
+      "items": [
+        {
+          "name": "Date Maamoul",
+          "quantity": 2,
+          "price": 185
+        },
+        {
+          "name": "Orchid Pot",
+          "quantity": 1,
+          "price": 350
+        }
+      ]
+    },
+    {
+      "id": 1005,
+      "order_type": "sweets",
+      "total_price": 365,
+      "delivery_date": "2026-12-06 15:00",
+      "created_at": "2026-12-06 06:15:00",
+      "status": "new",
+      "customer_name": "Nour Rashad",
+      "branch": "Charlotte Sweets - Mansoura 6",
+      "payment_method": "cash",
+      "address": "25 Said Zaghloul St, Zagazig",
+      "phone": "01240001565",
+      "lat": 30.3,
+      "lng": 31.45,
+      "map_desc": "Delivery to Zagazig",
+      "items": [
+        {
+          "name": "Hazelnut Praline",
+          "quantity": 3,
+          "price": 210
+        },
+        {
+          "name": "Peony Basket",
+          "quantity": 1,
+          "price": 390
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "order_type": "cake",
+      "total_price": 402,
+      "delivery_date": "2026-12-07 16:00",
+      "created_at": "2026-12-07 07:16:00",
+      "status": "new",
+      "customer_name": "Hassan Zaki",
+      "branch": "Charlotte Sweets - Cairo 7",
+      "payment_method": "card",
+      "address": "26 El Gomhoria St, Mansoura",
+      "phone": "01240001878",
+      "lat": 30.35,
+      "lng": 31.49,
+      "map_desc": "Delivery to Mansoura",
+      "items": [
+        {
+          "name": "Cheesecake Slice",
+          "quantity": 1,
+          "price": 235
+        },
+        {
+          "name": "Jasmine Wreath",
+          "quantity": 1,
+          "price": 430
+        }
+      ]
+    },
+    {
+      "id": 1007,
+      "order_type": "flower",
+      "total_price": 439,
+      "delivery_date": "2026-12-08 17:00",
+      "created_at": "2026-12-08 08:17:00",
+      "status": "new",
+      "customer_name": "Aya Nabil",
+      "branch": "Charlotte Sweets - Alexandria 8",
+      "payment_method": "cash",
+      "address": "27 Talaat Harb St, Cairo",
+      "phone": "01240002191",
+      "lat": 30.4,
+      "lng": 31.53,
+      "map_desc": "Delivery to Cairo",
+      "items": [
+        {
+          "name": "Macaron Set",
+          "quantity": 2,
+          "price": 260
+        },
+        {
+          "name": "Pink Rose Cube",
+          "quantity": 1,
+          "price": 470
+        }
+      ]
+    },
+    {
+      "id": 1008,
+      "order_type": "sweets",
+      "total_price": 476,
+      "delivery_date": "2026-12-09 18:00",
+      "created_at": "2026-12-09 09:18:00",
+      "status": "new",
+      "customer_name": "Omar Samir",
+      "branch": "Charlotte Sweets - Cairo 1",
+      "payment_method": "card",
+      "address": "28 Corniche Rd, Alexandria",
+      "phone": "01240002504",
+      "lat": 30.45,
+      "lng": 31.57,
+      "map_desc": "Delivery to Alexandria",
+      "items": [
+        {
+          "name": "Honey Cake",
+          "quantity": 3,
+          "price": 285
+        },
+        {
+          "name": "Red Rose Bouquet",
+          "quantity": 1,
+          "price": 190
+        }
+      ]
+    },
+    {
+      "id": 1009,
+      "order_type": "cake",
+      "total_price": 513,
+      "delivery_date": "2026-12-10 10:00",
+      "created_at": "2026-12-10 01:10:00",
+      "status": "new",
+      "customer_name": "Dina Fathy",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "payment_method": "cash",
+      "address": "29 El Geish St, Tanta",
+      "phone": "01240002817",
+      "lat": 30.5,
+      "lng": 31.61,
+      "map_desc": "Delivery to Tanta",
+      "items": [
+        {
+          "name": "Walnut Brownie",
+          "quantity": 1,
+          "price": 310
+        },
+        {
+          "name": "White Lily Arrangement",
+          "quantity": 1,
+          "price": 230
+        }
+      ]
+    },
+    {
+      "id": 1010,
+      "order_type": "flower",
+      "total_price": 550,
+      "delivery_date": "2026-12-11 11:00",
+      "created_at": "2026-12-11 02:11:00",
+      "status": "new",
+      "customer_name": "Tarek Ibrahim",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "payment_method": "card",
+      "address": "30 Port Said St, Damietta",
+      "phone": "01240003130",
+      "lat": 30.55,
+      "lng": 31.65,
+      "map_desc": "Delivery to Damietta",
+      "items": [
+        {
+          "name": "Kunafa Roll",
+          "quantity": 2,
+          "price": 335
+        },
+        {
+          "name": "Mixed Tulip Box",
+          "quantity": 1,
+          "price": 270
+        }
+      ]
+    },
+    {
+      "id": 1011,
+      "order_type": "sweets",
+      "total_price": 587,
+      "delivery_date": "2026-12-12 12:00",
+      "created_at": "2026-12-12 03:12:00",
+      "status": "new",
+      "customer_name": "Hana Salah",
+      "branch": "Charlotte Sweets - Damietta 4",
+      "payment_method": "cash",
+      "address": "31 Said Zaghloul St, Zagazig",
+      "phone": "01240003443",
+      "lat": 30.6,
+      "lng": 31.69,
+      "map_desc": "Delivery to Zagazig",
+      "items": [
+        {
+          "name": "Cinnamon Roll",
+          "quantity": 3,
+          "price": 360
+        },
+        {
+          "name": "Sunflower Bunch",
+          "quantity": 1,
+          "price": 310
+        }
+      ]
+    }
+  ],
+  "completed-orders": [
+    {
+      "id": 1001,
+      "order_type": "flower",
+      "total_price": 217,
+      "delivery_date": "2026-12-02 11:00",
+      "created_at": "2026-12-02 02:11:00",
+      "status": "completed",
+      "customer_name": "Mona Mostafa",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "payment_method": "cash",
+      "address": "21 Talaat Harb St, Cairo",
+      "phone": "01240000313",
+      "lat": 30.1,
+      "lng": 31.29,
+      "map_desc": "Delivery to Cairo",
+      "items": [
+        {
+          "name": "Pistachio Baklava",
+          "quantity": 2,
+          "price": 110
+        },
+        {
+          "name": "White Lily Arrangement",
+          "quantity": 1,
+          "price": 230
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "order_type": "sweets",
+      "total_price": 254,
+      "delivery_date": "2026-12-03 12:00",
+      "created_at": "2026-12-03 03:12:00",
+      "status": "completed",
+      "customer_name": "Youssef Sherif",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "payment_method": "card",
+      "address": "22 Corniche Rd, Alexandria",
+      "phone": "01240000626",
+      "lat": 30.15,
+      "lng": 31.33,
+      "map_desc": "Delivery to Alexandria",
+      "items": [
+        {
+          "name": "Red Velvet Cake",
+          "quantity": 3,
+          "price": 135
+        },
+        {
+          "name": "Mixed Tulip Box",
+          "quantity": 1,
+          "price": 270
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "order_type": "cake",
+      "total_price": 291,
+      "delivery_date": "2026-12-04 13:00",
+      "created_at": "2026-12-04 04:13:00",
+      "status": "completed",
+      "customer_name": "Salma Kamal",
+      "branch": "Charlotte Sweets - Damietta 4",
+      "payment_method": "cash",
+      "address": "23 El Geish St, Tanta",
+      "phone": "01240000939",
+      "lat": 30.2,
+      "lng": 31.37,
+      "map_desc": "Delivery to Tanta",
+      "items": [
+        {
+          "name": "Almond Croissant",
+          "quantity": 1,
+          "price": 160
+        },
+        {
+          "name": "Sunflower Bunch",
+          "quantity": 1,
+          "price": 310
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "order_type": "flower",
+      "total_price": 328,
+      "delivery_date": "2026-12-05 14:00",
+      "created_at": "2026-12-05 05:14:00",
+      "status": "completed",
+      "customer_name": "Karim Fouad",
+      "branch": "Charlotte Sweets - Zagazig 5",
+      "payment_method": "card",
+      "address": "24 Port Said St, Damietta",
+      "phone": "01240001252",
+      "lat": 30.25,
+      "lng": 31.41,
+      "map_desc": "Delivery to Damietta",
+      "items": [
+        {
+          "name": "Date Maamoul",
+          "quantity": 2,
+          "price": 185
+        },
+        {
+          "name": "Orchid Pot",
+          "quantity": 1,
+          "price": 350
+        }
+      ]
+    },
+    {
+      "id": 1005,
+      "order_type": "sweets",
+      "total_price": 365,
+      "delivery_date": "2026-12-06 15:00",
+      "created_at": "2026-12-06 06:15:00",
+      "status": "completed",
+      "customer_name": "Nour Rashad",
+      "branch": "Charlotte Sweets - Mansoura 6",
+      "payment_method": "cash",
+      "address": "25 Said Zaghloul St, Zagazig",
+      "phone": "01240001565",
+      "lat": 30.3,
+      "lng": 31.45,
+      "map_desc": "Delivery to Zagazig",
+      "items": [
+        {
+          "name": "Hazelnut Praline",
+          "quantity": 3,
+          "price": 210
+        },
+        {
+          "name": "Peony Basket",
+          "quantity": 1,
+          "price": 390
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "order_type": "cake",
+      "total_price": 402,
+      "delivery_date": "2026-12-07 16:00",
+      "created_at": "2026-12-07 07:16:00",
+      "status": "completed",
+      "customer_name": "Hassan Zaki",
+      "branch": "Charlotte Sweets - Cairo 7",
+      "payment_method": "card",
+      "address": "26 El Gomhoria St, Mansoura",
+      "phone": "01240001878",
+      "lat": 30.35,
+      "lng": 31.49,
+      "map_desc": "Delivery to Mansoura",
+      "items": [
+        {
+          "name": "Cheesecake Slice",
+          "quantity": 1,
+          "price": 235
+        },
+        {
+          "name": "Jasmine Wreath",
+          "quantity": 1,
+          "price": 430
+        }
+      ]
+    },
+    {
+      "id": 1007,
+      "order_type": "flower",
+      "total_price": 439,
+      "delivery_date": "2026-12-08 17:00",
+      "created_at": "2026-12-08 08:17:00",
+      "status": "completed",
+      "customer_name": "Aya Nabil",
+      "branch": "Charlotte Sweets - Alexandria 8",
+      "payment_method": "cash",
+      "address": "27 Talaat Harb St, Cairo",
+      "phone": "01240002191",
+      "lat": 30.4,
+      "lng": 31.53,
+      "map_desc": "Delivery to Cairo",
+      "items": [
+        {
+          "name": "Macaron Set",
+          "quantity": 2,
+          "price": 260
+        },
+        {
+          "name": "Pink Rose Cube",
+          "quantity": 1,
+          "price": 470
+        }
+      ]
+    },
+    {
+      "id": 1008,
+      "order_type": "sweets",
+      "total_price": 476,
+      "delivery_date": "2026-12-09 18:00",
+      "created_at": "2026-12-09 09:18:00",
+      "status": "completed",
+      "customer_name": "Omar Samir",
+      "branch": "Charlotte Sweets - Cairo 1",
+      "payment_method": "card",
+      "address": "28 Corniche Rd, Alexandria",
+      "phone": "01240002504",
+      "lat": 30.45,
+      "lng": 31.57,
+      "map_desc": "Delivery to Alexandria",
+      "items": [
+        {
+          "name": "Honey Cake",
+          "quantity": 3,
+          "price": 285
+        },
+        {
+          "name": "Red Rose Bouquet",
+          "quantity": 1,
+          "price": 190
+        }
+      ]
+    },
+    {
+      "id": 1009,
+      "order_type": "cake",
+      "total_price": 513,
+      "delivery_date": "2026-12-10 10:00",
+      "created_at": "2026-12-10 01:10:00",
+      "status": "completed",
+      "customer_name": "Dina Fathy",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "payment_method": "cash",
+      "address": "29 El Geish St, Tanta",
+      "phone": "01240002817",
+      "lat": 30.5,
+      "lng": 31.61,
+      "map_desc": "Delivery to Tanta",
+      "items": [
+        {
+          "name": "Walnut Brownie",
+          "quantity": 1,
+          "price": 310
+        },
+        {
+          "name": "White Lily Arrangement",
+          "quantity": 1,
+          "price": 230
+        }
+      ]
+    }
+  ],
+  "pending-orders": [
+    {
+      "id": 1001,
+      "order_type": "flower",
+      "total_price": 217,
+      "delivery_date": "2026-12-02 11:00",
+      "created_at": "2026-12-02 02:11:00",
+      "status": "pending",
+      "customer_name": "Mona Mostafa",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "payment_method": "cash",
+      "address": "21 Talaat Harb St, Cairo",
+      "phone": "01240000313",
+      "lat": 30.1,
+      "lng": 31.29,
+      "map_desc": "Delivery to Cairo",
+      "items": [
+        {
+          "name": "Pistachio Baklava",
+          "quantity": 2,
+          "price": 110
+        },
+        {
+          "name": "White Lily Arrangement",
+          "quantity": 1,
+          "price": 230
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "order_type": "sweets",
+      "total_price": 254,
+      "delivery_date": "2026-12-03 12:00",
+      "created_at": "2026-12-03 03:12:00",
+      "status": "pending",
+      "customer_name": "Youssef Sherif",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "payment_method": "card",
+      "address": "22 Corniche Rd, Alexandria",
+      "phone": "01240000626",
+      "lat": 30.15,
+      "lng": 31.33,
+      "map_desc": "Delivery to Alexandria",
+      "items": [
+        {
+          "name": "Red Velvet Cake",
+          "quantity": 3,
+          "price": 135
+        },
+        {
+          "name": "Mixed Tulip Box",
+          "quantity": 1,
+          "price": 270
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "order_type": "cake",
+      "total_price": 291,
+      "delivery_date": "2026-12-04 13:00",
+      "created_at": "2026-12-04 04:13:00",
+      "status": "pending",
+      "customer_name": "Salma Kamal",
+      "branch": "Charlotte Sweets - Damietta 4",
+      "payment_method": "cash",
+      "address": "23 El Geish St, Tanta",
+      "phone": "01240000939",
+      "lat": 30.2,
+      "lng": 31.37,
+      "map_desc": "Delivery to Tanta",
+      "items": [
+        {
+          "name": "Almond Croissant",
+          "quantity": 1,
+          "price": 160
+        },
+        {
+          "name": "Sunflower Bunch",
+          "quantity": 1,
+          "price": 310
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "order_type": "flower",
+      "total_price": 328,
+      "delivery_date": "2026-12-05 14:00",
+      "created_at": "2026-12-05 05:14:00",
+      "status": "pending",
+      "customer_name": "Karim Fouad",
+      "branch": "Charlotte Sweets - Zagazig 5",
+      "payment_method": "card",
+      "address": "24 Port Said St, Damietta",
+      "phone": "01240001252",
+      "lat": 30.25,
+      "lng": 31.41,
+      "map_desc": "Delivery to Damietta",
+      "items": [
+        {
+          "name": "Date Maamoul",
+          "quantity": 2,
+          "price": 185
+        },
+        {
+          "name": "Orchid Pot",
+          "quantity": 1,
+          "price": 350
+        }
+      ]
+    },
+    {
+      "id": 1005,
+      "order_type": "sweets",
+      "total_price": 365,
+      "delivery_date": "2026-12-06 15:00",
+      "created_at": "2026-12-06 06:15:00",
+      "status": "pending",
+      "customer_name": "Nour Rashad",
+      "branch": "Charlotte Sweets - Mansoura 6",
+      "payment_method": "cash",
+      "address": "25 Said Zaghloul St, Zagazig",
+      "phone": "01240001565",
+      "lat": 30.3,
+      "lng": 31.45,
+      "map_desc": "Delivery to Zagazig",
+      "items": [
+        {
+          "name": "Hazelnut Praline",
+          "quantity": 3,
+          "price": 210
+        },
+        {
+          "name": "Peony Basket",
+          "quantity": 1,
+          "price": 390
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "order_type": "cake",
+      "total_price": 402,
+      "delivery_date": "2026-12-07 16:00",
+      "created_at": "2026-12-07 07:16:00",
+      "status": "pending",
+      "customer_name": "Hassan Zaki",
+      "branch": "Charlotte Sweets - Cairo 7",
+      "payment_method": "card",
+      "address": "26 El Gomhoria St, Mansoura",
+      "phone": "01240001878",
+      "lat": 30.35,
+      "lng": 31.49,
+      "map_desc": "Delivery to Mansoura",
+      "items": [
+        {
+          "name": "Cheesecake Slice",
+          "quantity": 1,
+          "price": 235
+        },
+        {
+          "name": "Jasmine Wreath",
+          "quantity": 1,
+          "price": 430
+        }
+      ]
+    },
+    {
+      "id": 1007,
+      "order_type": "flower",
+      "total_price": 439,
+      "delivery_date": "2026-12-08 17:00",
+      "created_at": "2026-12-08 08:17:00",
+      "status": "pending",
+      "customer_name": "Aya Nabil",
+      "branch": "Charlotte Sweets - Alexandria 8",
+      "payment_method": "cash",
+      "address": "27 Talaat Harb St, Cairo",
+      "phone": "01240002191",
+      "lat": 30.4,
+      "lng": 31.53,
+      "map_desc": "Delivery to Cairo",
+      "items": [
+        {
+          "name": "Macaron Set",
+          "quantity": 2,
+          "price": 260
+        },
+        {
+          "name": "Pink Rose Cube",
+          "quantity": 1,
+          "price": 470
+        }
+      ]
+    },
+    {
+      "id": 1008,
+      "order_type": "sweets",
+      "total_price": 476,
+      "delivery_date": "2026-12-09 18:00",
+      "created_at": "2026-12-09 09:18:00",
+      "status": "pending",
+      "customer_name": "Omar Samir",
+      "branch": "Charlotte Sweets - Cairo 1",
+      "payment_method": "card",
+      "address": "28 Corniche Rd, Alexandria",
+      "phone": "01240002504",
+      "lat": 30.45,
+      "lng": 31.57,
+      "map_desc": "Delivery to Alexandria",
+      "items": [
+        {
+          "name": "Honey Cake",
+          "quantity": 3,
+          "price": 285
+        },
+        {
+          "name": "Red Rose Bouquet",
+          "quantity": 1,
+          "price": 190
+        }
+      ]
+    },
+    {
+      "id": 1009,
+      "order_type": "cake",
+      "total_price": 513,
+      "delivery_date": "2026-12-10 10:00",
+      "created_at": "2026-12-10 01:10:00",
+      "status": "pending",
+      "customer_name": "Dina Fathy",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "payment_method": "cash",
+      "address": "29 El Geish St, Tanta",
+      "phone": "01240002817",
+      "lat": 30.5,
+      "lng": 31.61,
+      "map_desc": "Delivery to Tanta",
+      "items": [
+        {
+          "name": "Walnut Brownie",
+          "quantity": 1,
+          "price": 310
+        },
+        {
+          "name": "White Lily Arrangement",
+          "quantity": 1,
+          "price": 230
+        }
+      ]
+    },
+    {
+      "id": 1010,
+      "order_type": "flower",
+      "total_price": 550,
+      "delivery_date": "2026-12-11 11:00",
+      "created_at": "2026-12-11 02:11:00",
+      "status": "pending",
+      "customer_name": "Tarek Ibrahim",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "payment_method": "card",
+      "address": "30 Port Said St, Damietta",
+      "phone": "01240003130",
+      "lat": 30.55,
+      "lng": 31.65,
+      "map_desc": "Delivery to Damietta",
+      "items": [
+        {
+          "name": "Kunafa Roll",
+          "quantity": 2,
+          "price": 335
+        },
+        {
+          "name": "Mixed Tulip Box",
+          "quantity": 1,
+          "price": 270
+        }
+      ]
+    },
+    {
+      "id": 1011,
+      "order_type": "sweets",
+      "total_price": 587,
+      "delivery_date": "2026-12-12 12:00",
+      "created_at": "2026-12-12 03:12:00",
+      "status": "pending",
+      "customer_name": "Hana Salah",
+      "branch": "Charlotte Sweets - Damietta 4",
+      "payment_method": "cash",
+      "address": "31 Said Zaghloul St, Zagazig",
+      "phone": "01240003443",
+      "lat": 30.6,
+      "lng": 31.69,
+      "map_desc": "Delivery to Zagazig",
+      "items": [
+        {
+          "name": "Cinnamon Roll",
+          "quantity": 3,
+          "price": 360
+        },
+        {
+          "name": "Sunflower Bunch",
+          "quantity": 1,
+          "price": 310
+        }
+      ]
+    },
+    {
+      "id": 1012,
+      "order_type": "cake",
+      "total_price": 624,
+      "delivery_date": "2026-12-13 13:00",
+      "created_at": "2026-12-13 04:13:00",
+      "status": "pending",
+      "customer_name": "Ahmed Adel",
+      "branch": "Charlotte Sweets - Zagazig 5",
+      "payment_method": "card",
+      "address": "32 El Gomhoria St, Mansoura",
+      "phone": "01240003756",
+      "lat": 30.65,
+      "lng": 31.73,
+      "map_desc": "Delivery to Mansoura",
+      "items": [
+        {
+          "name": "Chocolate Truffle Box",
+          "quantity": 1,
+          "price": 85
+        },
+        {
+          "name": "Orchid Pot",
+          "quantity": 1,
+          "price": 350
+        }
+      ]
+    }
+  ],
+  "delivered-orders": [
+    {
+      "id": 1001,
+      "order_type": "flower",
+      "total_price": 217,
+      "delivery_date": "2026-12-02 11:00",
+      "created_at": "2026-12-02 02:11:00",
+      "status": "delivered",
+      "customer_name": "Mona Mostafa",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "payment_method": "cash",
+      "address": "21 Talaat Harb St, Cairo",
+      "phone": "01240000313",
+      "lat": 30.1,
+      "lng": 31.29,
+      "map_desc": "Delivery to Cairo",
+      "items": [
+        {
+          "name": "Pistachio Baklava",
+          "quantity": 2,
+          "price": 110
+        },
+        {
+          "name": "White Lily Arrangement",
+          "quantity": 1,
+          "price": 230
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "order_type": "sweets",
+      "total_price": 254,
+      "delivery_date": "2026-12-03 12:00",
+      "created_at": "2026-12-03 03:12:00",
+      "status": "delivered",
+      "customer_name": "Youssef Sherif",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "payment_method": "card",
+      "address": "22 Corniche Rd, Alexandria",
+      "phone": "01240000626",
+      "lat": 30.15,
+      "lng": 31.33,
+      "map_desc": "Delivery to Alexandria",
+      "items": [
+        {
+          "name": "Red Velvet Cake",
+          "quantity": 3,
+          "price": 135
+        },
+        {
+          "name": "Mixed Tulip Box",
+          "quantity": 1,
+          "price": 270
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "order_type": "cake",
+      "total_price": 291,
+      "delivery_date": "2026-12-04 13:00",
+      "created_at": "2026-12-04 04:13:00",
+      "status": "delivered",
+      "customer_name": "Salma Kamal",
+      "branch": "Charlotte Sweets - Damietta 4",
+      "payment_method": "cash",
+      "address": "23 El Geish St, Tanta",
+      "phone": "01240000939",
+      "lat": 30.2,
+      "lng": 31.37,
+      "map_desc": "Delivery to Tanta",
+      "items": [
+        {
+          "name": "Almond Croissant",
+          "quantity": 1,
+          "price": 160
+        },
+        {
+          "name": "Sunflower Bunch",
+          "quantity": 1,
+          "price": 310
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "order_type": "flower",
+      "total_price": 328,
+      "delivery_date": "2026-12-05 14:00",
+      "created_at": "2026-12-05 05:14:00",
+      "status": "delivered",
+      "customer_name": "Karim Fouad",
+      "branch": "Charlotte Sweets - Zagazig 5",
+      "payment_method": "card",
+      "address": "24 Port Said St, Damietta",
+      "phone": "01240001252",
+      "lat": 30.25,
+      "lng": 31.41,
+      "map_desc": "Delivery to Damietta",
+      "items": [
+        {
+          "name": "Date Maamoul",
+          "quantity": 2,
+          "price": 185
+        },
+        {
+          "name": "Orchid Pot",
+          "quantity": 1,
+          "price": 350
+        }
+      ]
+    },
+    {
+      "id": 1005,
+      "order_type": "sweets",
+      "total_price": 365,
+      "delivery_date": "2026-12-06 15:00",
+      "created_at": "2026-12-06 06:15:00",
+      "status": "delivered",
+      "customer_name": "Nour Rashad",
+      "branch": "Charlotte Sweets - Mansoura 6",
+      "payment_method": "cash",
+      "address": "25 Said Zaghloul St, Zagazig",
+      "phone": "01240001565",
+      "lat": 30.3,
+      "lng": 31.45,
+      "map_desc": "Delivery to Zagazig",
+      "items": [
+        {
+          "name": "Hazelnut Praline",
+          "quantity": 3,
+          "price": 210
+        },
+        {
+          "name": "Peony Basket",
+          "quantity": 1,
+          "price": 390
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "order_type": "cake",
+      "total_price": 402,
+      "delivery_date": "2026-12-07 16:00",
+      "created_at": "2026-12-07 07:16:00",
+      "status": "delivered",
+      "customer_name": "Hassan Zaki",
+      "branch": "Charlotte Sweets - Cairo 7",
+      "payment_method": "card",
+      "address": "26 El Gomhoria St, Mansoura",
+      "phone": "01240001878",
+      "lat": 30.35,
+      "lng": 31.49,
+      "map_desc": "Delivery to Mansoura",
+      "items": [
+        {
+          "name": "Cheesecake Slice",
+          "quantity": 1,
+          "price": 235
+        },
+        {
+          "name": "Jasmine Wreath",
+          "quantity": 1,
+          "price": 430
+        }
+      ]
+    },
+    {
+      "id": 1007,
+      "order_type": "flower",
+      "total_price": 439,
+      "delivery_date": "2026-12-08 17:00",
+      "created_at": "2026-12-08 08:17:00",
+      "status": "delivered",
+      "customer_name": "Aya Nabil",
+      "branch": "Charlotte Sweets - Alexandria 8",
+      "payment_method": "cash",
+      "address": "27 Talaat Harb St, Cairo",
+      "phone": "01240002191",
+      "lat": 30.4,
+      "lng": 31.53,
+      "map_desc": "Delivery to Cairo",
+      "items": [
+        {
+          "name": "Macaron Set",
+          "quantity": 2,
+          "price": 260
+        },
+        {
+          "name": "Pink Rose Cube",
+          "quantity": 1,
+          "price": 470
+        }
+      ]
+    },
+    {
+      "id": 1008,
+      "order_type": "sweets",
+      "total_price": 476,
+      "delivery_date": "2026-12-09 18:00",
+      "created_at": "2026-12-09 09:18:00",
+      "status": "delivered",
+      "customer_name": "Omar Samir",
+      "branch": "Charlotte Sweets - Cairo 1",
+      "payment_method": "card",
+      "address": "28 Corniche Rd, Alexandria",
+      "phone": "01240002504",
+      "lat": 30.45,
+      "lng": 31.57,
+      "map_desc": "Delivery to Alexandria",
+      "items": [
+        {
+          "name": "Honey Cake",
+          "quantity": 3,
+          "price": 285
+        },
+        {
+          "name": "Red Rose Bouquet",
+          "quantity": 1,
+          "price": 190
+        }
+      ]
+    },
+    {
+      "id": 1009,
+      "order_type": "cake",
+      "total_price": 513,
+      "delivery_date": "2026-12-10 10:00",
+      "created_at": "2026-12-10 01:10:00",
+      "status": "delivered",
+      "customer_name": "Dina Fathy",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "payment_method": "cash",
+      "address": "29 El Geish St, Tanta",
+      "phone": "01240002817",
+      "lat": 30.5,
+      "lng": 31.61,
+      "map_desc": "Delivery to Tanta",
+      "items": [
+        {
+          "name": "Walnut Brownie",
+          "quantity": 1,
+          "price": 310
+        },
+        {
+          "name": "White Lily Arrangement",
+          "quantity": 1,
+          "price": 230
+        }
+      ]
+    },
+    {
+      "id": 1010,
+      "order_type": "flower",
+      "total_price": 550,
+      "delivery_date": "2026-12-11 11:00",
+      "created_at": "2026-12-11 02:11:00",
+      "status": "delivered",
+      "customer_name": "Tarek Ibrahim",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "payment_method": "card",
+      "address": "30 Port Said St, Damietta",
+      "phone": "01240003130",
+      "lat": 30.55,
+      "lng": 31.65,
+      "map_desc": "Delivery to Damietta",
+      "items": [
+        {
+          "name": "Kunafa Roll",
+          "quantity": 2,
+          "price": 335
+        },
+        {
+          "name": "Mixed Tulip Box",
+          "quantity": 1,
+          "price": 270
+        }
+      ]
+    }
+  ],
+  "rejected-orders": [
+    {
+      "id": 1001,
+      "order_type": "flower",
+      "total_price": 217,
+      "delivery_date": "2026-12-02 11:00",
+      "created_at": "2026-12-02 02:11:00",
+      "status": "rejected",
+      "customer_name": "Mona Mostafa",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "payment_method": "cash",
+      "address": "21 Talaat Harb St, Cairo",
+      "phone": "01240000313",
+      "lat": 30.1,
+      "lng": 31.29,
+      "map_desc": "Delivery to Cairo",
+      "items": [
+        {
+          "name": "Pistachio Baklava",
+          "quantity": 2,
+          "price": 110
+        },
+        {
+          "name": "White Lily Arrangement",
+          "quantity": 1,
+          "price": 230
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "order_type": "sweets",
+      "total_price": 254,
+      "delivery_date": "2026-12-03 12:00",
+      "created_at": "2026-12-03 03:12:00",
+      "status": "rejected",
+      "customer_name": "Youssef Sherif",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "payment_method": "card",
+      "address": "22 Corniche Rd, Alexandria",
+      "phone": "01240000626",
+      "lat": 30.15,
+      "lng": 31.33,
+      "map_desc": "Delivery to Alexandria",
+      "items": [
+        {
+          "name": "Red Velvet Cake",
+          "quantity": 3,
+          "price": 135
+        },
+        {
+          "name": "Mixed Tulip Box",
+          "quantity": 1,
+          "price": 270
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "order_type": "cake",
+      "total_price": 291,
+      "delivery_date": "2026-12-04 13:00",
+      "created_at": "2026-12-04 04:13:00",
+      "status": "rejected",
+      "customer_name": "Salma Kamal",
+      "branch": "Charlotte Sweets - Damietta 4",
+      "payment_method": "cash",
+      "address": "23 El Geish St, Tanta",
+      "phone": "01240000939",
+      "lat": 30.2,
+      "lng": 31.37,
+      "map_desc": "Delivery to Tanta",
+      "items": [
+        {
+          "name": "Almond Croissant",
+          "quantity": 1,
+          "price": 160
+        },
+        {
+          "name": "Sunflower Bunch",
+          "quantity": 1,
+          "price": 310
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "order_type": "flower",
+      "total_price": 328,
+      "delivery_date": "2026-12-05 14:00",
+      "created_at": "2026-12-05 05:14:00",
+      "status": "rejected",
+      "customer_name": "Karim Fouad",
+      "branch": "Charlotte Sweets - Zagazig 5",
+      "payment_method": "card",
+      "address": "24 Port Said St, Damietta",
+      "phone": "01240001252",
+      "lat": 30.25,
+      "lng": 31.41,
+      "map_desc": "Delivery to Damietta",
+      "items": [
+        {
+          "name": "Date Maamoul",
+          "quantity": 2,
+          "price": 185
+        },
+        {
+          "name": "Orchid Pot",
+          "quantity": 1,
+          "price": 350
+        }
+      ]
+    },
+    {
+      "id": 1005,
+      "order_type": "sweets",
+      "total_price": 365,
+      "delivery_date": "2026-12-06 15:00",
+      "created_at": "2026-12-06 06:15:00",
+      "status": "rejected",
+      "customer_name": "Nour Rashad",
+      "branch": "Charlotte Sweets - Mansoura 6",
+      "payment_method": "cash",
+      "address": "25 Said Zaghloul St, Zagazig",
+      "phone": "01240001565",
+      "lat": 30.3,
+      "lng": 31.45,
+      "map_desc": "Delivery to Zagazig",
+      "items": [
+        {
+          "name": "Hazelnut Praline",
+          "quantity": 3,
+          "price": 210
+        },
+        {
+          "name": "Peony Basket",
+          "quantity": 1,
+          "price": 390
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "order_type": "cake",
+      "total_price": 402,
+      "delivery_date": "2026-12-07 16:00",
+      "created_at": "2026-12-07 07:16:00",
+      "status": "rejected",
+      "customer_name": "Hassan Zaki",
+      "branch": "Charlotte Sweets - Cairo 7",
+      "payment_method": "card",
+      "address": "26 El Gomhoria St, Mansoura",
+      "phone": "01240001878",
+      "lat": 30.35,
+      "lng": 31.49,
+      "map_desc": "Delivery to Mansoura",
+      "items": [
+        {
+          "name": "Cheesecake Slice",
+          "quantity": 1,
+          "price": 235
+        },
+        {
+          "name": "Jasmine Wreath",
+          "quantity": 1,
+          "price": 430
+        }
+      ]
+    },
+    {
+      "id": 1007,
+      "order_type": "flower",
+      "total_price": 439,
+      "delivery_date": "2026-12-08 17:00",
+      "created_at": "2026-12-08 08:17:00",
+      "status": "rejected",
+      "customer_name": "Aya Nabil",
+      "branch": "Charlotte Sweets - Alexandria 8",
+      "payment_method": "cash",
+      "address": "27 Talaat Harb St, Cairo",
+      "phone": "01240002191",
+      "lat": 30.4,
+      "lng": 31.53,
+      "map_desc": "Delivery to Cairo",
+      "items": [
+        {
+          "name": "Macaron Set",
+          "quantity": 2,
+          "price": 260
+        },
+        {
+          "name": "Pink Rose Cube",
+          "quantity": 1,
+          "price": 470
+        }
+      ]
+    }
+  ],
+  "returned-orders": [
+    {
+      "id": 1001,
+      "order_type": "flower",
+      "total_price": 217,
+      "delivery_date": "2026-12-02 11:00",
+      "created_at": "2026-12-02 02:11:00",
+      "status": "returned",
+      "customer_name": "Mona Mostafa",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "payment_method": "cash",
+      "address": "21 Talaat Harb St, Cairo",
+      "phone": "01240000313",
+      "lat": 30.1,
+      "lng": 31.29,
+      "map_desc": "Delivery to Cairo",
+      "items": [
+        {
+          "name": "Pistachio Baklava",
+          "quantity": 2,
+          "price": 110
+        },
+        {
+          "name": "White Lily Arrangement",
+          "quantity": 1,
+          "price": 230
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "order_type": "sweets",
+      "total_price": 254,
+      "delivery_date": "2026-12-03 12:00",
+      "created_at": "2026-12-03 03:12:00",
+      "status": "returned",
+      "customer_name": "Youssef Sherif",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "payment_method": "card",
+      "address": "22 Corniche Rd, Alexandria",
+      "phone": "01240000626",
+      "lat": 30.15,
+      "lng": 31.33,
+      "map_desc": "Delivery to Alexandria",
+      "items": [
+        {
+          "name": "Red Velvet Cake",
+          "quantity": 3,
+          "price": 135
+        },
+        {
+          "name": "Mixed Tulip Box",
+          "quantity": 1,
+          "price": 270
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "order_type": "cake",
+      "total_price": 291,
+      "delivery_date": "2026-12-04 13:00",
+      "created_at": "2026-12-04 04:13:00",
+      "status": "returned",
+      "customer_name": "Salma Kamal",
+      "branch": "Charlotte Sweets - Damietta 4",
+      "payment_method": "cash",
+      "address": "23 El Geish St, Tanta",
+      "phone": "01240000939",
+      "lat": 30.2,
+      "lng": 31.37,
+      "map_desc": "Delivery to Tanta",
+      "items": [
+        {
+          "name": "Almond Croissant",
+          "quantity": 1,
+          "price": 160
+        },
+        {
+          "name": "Sunflower Bunch",
+          "quantity": 1,
+          "price": 310
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "order_type": "flower",
+      "total_price": 328,
+      "delivery_date": "2026-12-05 14:00",
+      "created_at": "2026-12-05 05:14:00",
+      "status": "returned",
+      "customer_name": "Karim Fouad",
+      "branch": "Charlotte Sweets - Zagazig 5",
+      "payment_method": "card",
+      "address": "24 Port Said St, Damietta",
+      "phone": "01240001252",
+      "lat": 30.25,
+      "lng": 31.41,
+      "map_desc": "Delivery to Damietta",
+      "items": [
+        {
+          "name": "Date Maamoul",
+          "quantity": 2,
+          "price": 185
+        },
+        {
+          "name": "Orchid Pot",
+          "quantity": 1,
+          "price": 350
+        }
+      ]
+    },
+    {
+      "id": 1005,
+      "order_type": "sweets",
+      "total_price": 365,
+      "delivery_date": "2026-12-06 15:00",
+      "created_at": "2026-12-06 06:15:00",
+      "status": "returned",
+      "customer_name": "Nour Rashad",
+      "branch": "Charlotte Sweets - Mansoura 6",
+      "payment_method": "cash",
+      "address": "25 Said Zaghloul St, Zagazig",
+      "phone": "01240001565",
+      "lat": 30.3,
+      "lng": 31.45,
+      "map_desc": "Delivery to Zagazig",
+      "items": [
+        {
+          "name": "Hazelnut Praline",
+          "quantity": 3,
+          "price": 210
+        },
+        {
+          "name": "Peony Basket",
+          "quantity": 1,
+          "price": 390
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "order_type": "cake",
+      "total_price": 402,
+      "delivery_date": "2026-12-07 16:00",
+      "created_at": "2026-12-07 07:16:00",
+      "status": "returned",
+      "customer_name": "Hassan Zaki",
+      "branch": "Charlotte Sweets - Cairo 7",
+      "payment_method": "card",
+      "address": "26 El Gomhoria St, Mansoura",
+      "phone": "01240001878",
+      "lat": 30.35,
+      "lng": 31.49,
+      "map_desc": "Delivery to Mansoura",
+      "items": [
+        {
+          "name": "Cheesecake Slice",
+          "quantity": 1,
+          "price": 235
+        },
+        {
+          "name": "Jasmine Wreath",
+          "quantity": 1,
+          "price": 430
+        }
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": 1001,
+      "order_type": "flower",
+      "total_price": 217,
+      "delivery_date": "2026-12-02 11:00",
+      "created_at": "2026-12-02 02:11:00",
+      "status": "delivered",
+      "customer_name": "Mona Mostafa",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "payment_method": "cash",
+      "address": "21 Talaat Harb St, Cairo",
+      "phone": "01240000313",
+      "lat": 30.1,
+      "lng": 31.29,
+      "map_desc": "Delivery to Cairo",
+      "items": [
+        {
+          "name": "Pistachio Baklava",
+          "quantity": 2,
+          "price": 110
+        },
+        {
+          "name": "White Lily Arrangement",
+          "quantity": 1,
+          "price": 230
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "order_type": "sweets",
+      "total_price": 254,
+      "delivery_date": "2026-12-03 12:00",
+      "created_at": "2026-12-03 03:12:00",
+      "status": "delivered",
+      "customer_name": "Youssef Sherif",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "payment_method": "card",
+      "address": "22 Corniche Rd, Alexandria",
+      "phone": "01240000626",
+      "lat": 30.15,
+      "lng": 31.33,
+      "map_desc": "Delivery to Alexandria",
+      "items": [
+        {
+          "name": "Red Velvet Cake",
+          "quantity": 3,
+          "price": 135
+        },
+        {
+          "name": "Mixed Tulip Box",
+          "quantity": 1,
+          "price": 270
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "order_type": "cake",
+      "total_price": 291,
+      "delivery_date": "2026-12-04 13:00",
+      "created_at": "2026-12-04 04:13:00",
+      "status": "delivered",
+      "customer_name": "Salma Kamal",
+      "branch": "Charlotte Sweets - Damietta 4",
+      "payment_method": "cash",
+      "address": "23 El Geish St, Tanta",
+      "phone": "01240000939",
+      "lat": 30.2,
+      "lng": 31.37,
+      "map_desc": "Delivery to Tanta",
+      "items": [
+        {
+          "name": "Almond Croissant",
+          "quantity": 1,
+          "price": 160
+        },
+        {
+          "name": "Sunflower Bunch",
+          "quantity": 1,
+          "price": 310
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "order_type": "flower",
+      "total_price": 328,
+      "delivery_date": "2026-12-05 14:00",
+      "created_at": "2026-12-05 05:14:00",
+      "status": "delivered",
+      "customer_name": "Karim Fouad",
+      "branch": "Charlotte Sweets - Zagazig 5",
+      "payment_method": "card",
+      "address": "24 Port Said St, Damietta",
+      "phone": "01240001252",
+      "lat": 30.25,
+      "lng": 31.41,
+      "map_desc": "Delivery to Damietta",
+      "items": [
+        {
+          "name": "Date Maamoul",
+          "quantity": 2,
+          "price": 185
+        },
+        {
+          "name": "Orchid Pot",
+          "quantity": 1,
+          "price": 350
+        }
+      ]
+    },
+    {
+      "id": 1005,
+      "order_type": "sweets",
+      "total_price": 365,
+      "delivery_date": "2026-12-06 15:00",
+      "created_at": "2026-12-06 06:15:00",
+      "status": "delivered",
+      "customer_name": "Nour Rashad",
+      "branch": "Charlotte Sweets - Mansoura 6",
+      "payment_method": "cash",
+      "address": "25 Said Zaghloul St, Zagazig",
+      "phone": "01240001565",
+      "lat": 30.3,
+      "lng": 31.45,
+      "map_desc": "Delivery to Zagazig",
+      "items": [
+        {
+          "name": "Hazelnut Praline",
+          "quantity": 3,
+          "price": 210
+        },
+        {
+          "name": "Peony Basket",
+          "quantity": 1,
+          "price": 390
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "order_type": "cake",
+      "total_price": 402,
+      "delivery_date": "2026-12-07 16:00",
+      "created_at": "2026-12-07 07:16:00",
+      "status": "delivered",
+      "customer_name": "Hassan Zaki",
+      "branch": "Charlotte Sweets - Cairo 7",
+      "payment_method": "card",
+      "address": "26 El Gomhoria St, Mansoura",
+      "phone": "01240001878",
+      "lat": 30.35,
+      "lng": 31.49,
+      "map_desc": "Delivery to Mansoura",
+      "items": [
+        {
+          "name": "Cheesecake Slice",
+          "quantity": 1,
+          "price": 235
+        },
+        {
+          "name": "Jasmine Wreath",
+          "quantity": 1,
+          "price": 430
+        }
+      ]
+    },
+    {
+      "id": 1007,
+      "order_type": "flower",
+      "total_price": 439,
+      "delivery_date": "2026-12-08 17:00",
+      "created_at": "2026-12-08 08:17:00",
+      "status": "delivered",
+      "customer_name": "Aya Nabil",
+      "branch": "Charlotte Sweets - Alexandria 8",
+      "payment_method": "cash",
+      "address": "27 Talaat Harb St, Cairo",
+      "phone": "01240002191",
+      "lat": 30.4,
+      "lng": 31.53,
+      "map_desc": "Delivery to Cairo",
+      "items": [
+        {
+          "name": "Macaron Set",
+          "quantity": 2,
+          "price": 260
+        },
+        {
+          "name": "Pink Rose Cube",
+          "quantity": 1,
+          "price": 470
+        }
+      ]
+    },
+    {
+      "id": 1008,
+      "order_type": "sweets",
+      "total_price": 476,
+      "delivery_date": "2026-12-09 18:00",
+      "created_at": "2026-12-09 09:18:00",
+      "status": "delivered",
+      "customer_name": "Omar Samir",
+      "branch": "Charlotte Sweets - Cairo 1",
+      "payment_method": "card",
+      "address": "28 Corniche Rd, Alexandria",
+      "phone": "01240002504",
+      "lat": 30.45,
+      "lng": 31.57,
+      "map_desc": "Delivery to Alexandria",
+      "items": [
+        {
+          "name": "Honey Cake",
+          "quantity": 3,
+          "price": 285
+        },
+        {
+          "name": "Red Rose Bouquet",
+          "quantity": 1,
+          "price": 190
+        }
+      ]
+    },
+    {
+      "id": 1009,
+      "order_type": "cake",
+      "total_price": 513,
+      "delivery_date": "2026-12-10 10:00",
+      "created_at": "2026-12-10 01:10:00",
+      "status": "delivered",
+      "customer_name": "Dina Fathy",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "payment_method": "cash",
+      "address": "29 El Geish St, Tanta",
+      "phone": "01240002817",
+      "lat": 30.5,
+      "lng": 31.61,
+      "map_desc": "Delivery to Tanta",
+      "items": [
+        {
+          "name": "Walnut Brownie",
+          "quantity": 1,
+          "price": 310
+        },
+        {
+          "name": "White Lily Arrangement",
+          "quantity": 1,
+          "price": 230
+        }
+      ]
+    },
+    {
+      "id": 1010,
+      "order_type": "flower",
+      "total_price": 550,
+      "delivery_date": "2026-12-11 11:00",
+      "created_at": "2026-12-11 02:11:00",
+      "status": "delivered",
+      "customer_name": "Tarek Ibrahim",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "payment_method": "card",
+      "address": "30 Port Said St, Damietta",
+      "phone": "01240003130",
+      "lat": 30.55,
+      "lng": 31.65,
+      "map_desc": "Delivery to Damietta",
+      "items": [
+        {
+          "name": "Kunafa Roll",
+          "quantity": 2,
+          "price": 335
+        },
+        {
+          "name": "Mixed Tulip Box",
+          "quantity": 1,
+          "price": 270
+        }
+      ]
+    },
+    {
+      "id": 1011,
+      "order_type": "sweets",
+      "total_price": 587,
+      "delivery_date": "2026-12-12 12:00",
+      "created_at": "2026-12-12 03:12:00",
+      "status": "delivered",
+      "customer_name": "Hana Salah",
+      "branch": "Charlotte Sweets - Damietta 4",
+      "payment_method": "cash",
+      "address": "31 Said Zaghloul St, Zagazig",
+      "phone": "01240003443",
+      "lat": 30.6,
+      "lng": 31.69,
+      "map_desc": "Delivery to Zagazig",
+      "items": [
+        {
+          "name": "Cinnamon Roll",
+          "quantity": 3,
+          "price": 360
+        },
+        {
+          "name": "Sunflower Bunch",
+          "quantity": 1,
+          "price": 310
+        }
+      ]
+    },
+    {
+      "id": 1012,
+      "order_type": "cake",
+      "total_price": 624,
+      "delivery_date": "2026-12-13 13:00",
+      "created_at": "2026-12-13 04:13:00",
+      "status": "delivered",
+      "customer_name": "Ahmed Adel",
+      "branch": "Charlotte Sweets - Zagazig 5",
+      "payment_method": "card",
+      "address": "32 El Gomhoria St, Mansoura",
+      "phone": "01240003756",
+      "lat": 30.65,
+      "lng": 31.73,
+      "map_desc": "Delivery to Mansoura",
+      "items": [
+        {
+          "name": "Chocolate Truffle Box",
+          "quantity": 1,
+          "price": 85
+        },
+        {
+          "name": "Orchid Pot",
+          "quantity": 1,
+          "price": 350
+        }
+      ]
+    }
+  ],
+  "all-deliveries": [
+    {
+      "id": 1,
+      "first_name": "Mona",
+      "last_name": "Ibrahim",
+      "email": "mona.ibrahim1@example.com",
+      "phone": "01130000271",
+      "image": "https://i.pravatar.cc/150?img=11",
+      "status": "active",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "verified_at": "2026-02-11 10:21:00",
+      "created_at": "2026-02-02 09:11:00",
+      "orders_count": 137
+    },
+    {
+      "id": 2,
+      "first_name": "Youssef",
+      "last_name": "Salah",
+      "email": "youssef.salah2@example.com",
+      "phone": "01130000542",
+      "image": "https://i.pravatar.cc/150?img=12",
+      "status": "active",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "verified_at": "2026-03-12 10:22:00",
+      "created_at": "2026-03-03 09:12:00",
+      "orders_count": 47
+    },
+    {
+      "id": 3,
+      "first_name": "Salma",
+      "last_name": "Adel",
+      "email": "salma.adel3@example.com",
+      "phone": "01130000813",
+      "image": "https://i.pravatar.cc/150?img=13",
+      "status": "pending",
+      "branch": "Charlotte Sweets - Damietta 4",
+      "verified_at": "2026-04-13 10:23:00",
+      "created_at": "2026-04-04 09:13:00",
+      "orders_count": 91
+    },
+    {
+      "id": 4,
+      "first_name": "Karim",
+      "last_name": "Mostafa",
+      "email": "karim.mostafa4@example.com",
+      "phone": "01130001084",
+      "image": "https://i.pravatar.cc/150?img=14",
+      "status": "active",
+      "branch": "Charlotte Sweets - Zagazig 5",
+      "verified_at": "2026-05-14 10:24:00",
+      "created_at": "2026-05-05 09:14:00",
+      "orders_count": 53
+    },
+    {
+      "id": 5,
+      "first_name": "Nour",
+      "last_name": "Sherif",
+      "email": "nour.sherif5@example.com",
+      "phone": "01130001355",
+      "image": "https://i.pravatar.cc/150?img=15",
+      "status": "active",
+      "branch": "Charlotte Sweets - Mansoura 6",
+      "verified_at": "2026-06-15 10:25:00",
+      "created_at": "2026-06-06 09:15:00",
+      "orders_count": 171
+    },
+    {
+      "id": 6,
+      "first_name": "Hassan",
+      "last_name": "Kamal",
+      "email": "hassan.kamal6@example.com",
+      "phone": "01130001626",
+      "image": "https://i.pravatar.cc/150?img=16",
+      "status": "pending",
+      "branch": "Charlotte Sweets - Cairo 7",
+      "verified_at": "2026-07-16 10:26:00",
+      "created_at": "2026-07-07 09:16:00",
+      "orders_count": 138
+    },
+    {
+      "id": 7,
+      "first_name": "Aya",
+      "last_name": "Fouad",
+      "email": "aya.fouad7@example.com",
+      "phone": "01130001897",
+      "image": "https://i.pravatar.cc/150?img=17",
+      "status": "active",
+      "branch": "Charlotte Sweets - Alexandria 8",
+      "verified_at": "2026-08-17 10:27:00",
+      "created_at": "2026-08-08 09:17:00",
+      "orders_count": 45
+    },
+    {
+      "id": 8,
+      "first_name": "Omar",
+      "last_name": "Rashad",
+      "email": "omar.rashad8@example.com",
+      "phone": "01130002168",
+      "image": "https://i.pravatar.cc/150?img=18",
+      "status": "active",
+      "branch": "Charlotte Sweets - Cairo 1",
+      "verified_at": "2026-09-18 10:28:00",
+      "created_at": "2026-09-01 09:18:00",
+      "orders_count": 174
+    },
+    {
+      "id": 9,
+      "first_name": "Dina",
+      "last_name": "Zaki",
+      "email": "dina.zaki9@example.com",
+      "phone": "01130002439",
+      "image": "https://i.pravatar.cc/150?img=19",
+      "status": "pending",
+      "branch": "Charlotte Sweets - Alexandria 2",
+      "verified_at": "2026-01-10 10:20:00",
+      "created_at": "2026-01-02 09:10:00",
+      "orders_count": 61
+    },
+    {
+      "id": 10,
+      "first_name": "Tarek",
+      "last_name": "Nabil",
+      "email": "tarek.nabil10@example.com",
+      "phone": "01130002710",
+      "image": "https://i.pravatar.cc/150?img=20",
+      "status": "active",
+      "branch": "Charlotte Sweets - Tanta 3",
+      "verified_at": "2026-02-11 10:21:00",
+      "created_at": "2026-02-03 09:11:00",
+      "orders_count": 87
+    }
+  ],
+  "delivery-summary": [
+    {
+      "delivery_id": 1,
+      "name": "Mona Ibrahim",
+      "orders": 137,
+      "total": 1720,
+      "paid": 890
+    },
+    {
+      "delivery_id": 2,
+      "name": "Youssef Salah",
+      "orders": 47,
+      "total": 1940,
+      "paid": 980
+    },
+    {
+      "delivery_id": 3,
+      "name": "Salma Adel",
+      "orders": 91,
+      "total": 2160,
+      "paid": 1070
+    },
+    {
+      "delivery_id": 4,
+      "name": "Karim Mostafa",
+      "orders": 53,
+      "total": 2380,
+      "paid": 1160
+    },
+    {
+      "delivery_id": 5,
+      "name": "Nour Sherif",
+      "orders": 171,
+      "total": 2600,
+      "paid": 1250
+    },
+    {
+      "delivery_id": 6,
+      "name": "Hassan Kamal",
+      "orders": 138,
+      "total": 2820,
+      "paid": 1340
+    },
+    {
+      "delivery_id": 7,
+      "name": "Aya Fouad",
+      "orders": 45,
+      "total": 3040,
+      "paid": 1430
+    },
+    {
+      "delivery_id": 8,
+      "name": "Omar Rashad",
+      "orders": 174,
+      "total": 3260,
+      "paid": 1520
+    },
+    {
+      "delivery_id": 9,
+      "name": "Dina Zaki",
+      "orders": 61,
+      "total": 3480,
+      "paid": 1610
+    },
+    {
+      "delivery_id": 10,
+      "name": "Tarek Nabil",
+      "orders": 87,
+      "total": 3700,
+      "paid": 1700
+    }
+  ],
+  "business": {
+    "total_sales": 682400,
+    "total_deposits": 214300,
+    "total_remaining": 468100,
+    "orders": [
+      {
+        "id": 5001,
+        "order_type": "cake",
+        "total_price": 640,
+        "deposit": 200,
+        "remaining": 440,
+        "delivery_id": 1,
+        "branch": "Charlotte Sweets - Cairo 1",
+        "delivery_date": "2026-12-18 13:00"
+      },
+      {
+        "id": 5002,
+        "order_type": "flower",
+        "total_price": 320,
+        "deposit": 120,
+        "remaining": 200,
+        "delivery_id": 2,
+        "branch": "Charlotte Sweets - Alexandria 2",
+        "delivery_date": "2026-12-19 11:00"
+      },
+      {
+        "id": 5003,
+        "order_type": "sweets",
+        "total_price": 480,
+        "deposit": 150,
+        "remaining": 330,
+        "delivery_id": 3,
+        "branch": "Charlotte Sweets - Tanta 3",
+        "delivery_date": "2026-12-20 16:30"
+      }
+    ]
+  },
+  "profile": {
+    "id": 1,
+    "first_name": "Amr",
+    "last_name": "Maher",
+    "email": "admin@charlotte.example.com",
+    "phone": "01000000000",
+    "image": "https://i.pravatar.cc/150?img=12",
+    "role": "Admin",
+    "branch": "Charlotte Sweets - Cairo 1"
+  },
+  "pending-managers": {
+    "key": "Manager",
+    "data": [
+      {
+        "id": 1,
+        "first_name": "Mona",
+        "last_name": "Ibrahim",
+        "email": "mona.ibrahim1@example.com",
+        "phone": "01130000271",
+        "image": "https://i.pravatar.cc/150?img=11",
+        "status": "active",
+        "branch": "Charlotte Sweets - Alexandria 2",
+        "verified_at": "2026-02-11 10:21:00",
+        "created_at": "2026-02-02 09:11:00"
+      },
+      {
+        "id": 2,
+        "first_name": "Youssef",
+        "last_name": "Salah",
+        "email": "youssef.salah2@example.com",
+        "phone": "01130000542",
+        "image": "https://i.pravatar.cc/150?img=12",
+        "status": "active",
+        "branch": "Charlotte Sweets - Tanta 3",
+        "verified_at": "2026-03-12 10:22:00",
+        "created_at": "2026-03-03 09:12:00"
+      },
+      {
+        "id": 3,
+        "first_name": "Salma",
+        "last_name": "Adel",
+        "email": "salma.adel3@example.com",
+        "phone": "01130000813",
+        "image": "https://i.pravatar.cc/150?img=13",
+        "status": "pending",
+        "branch": "Charlotte Sweets - Damietta 4",
+        "verified_at": "2026-04-13 10:23:00",
+        "created_at": "2026-04-04 09:13:00"
+      }
+    ]
+  },
+  "pending-sales": {
+    "key": "Sales Representative",
+    "data": [
+      {
+        "id": 1,
+        "first_name": "Mona",
+        "last_name": "Ibrahim",
+        "email": "mona.ibrahim1@example.com",
+        "phone": "01130000271",
+        "image": "https://i.pravatar.cc/150?img=11",
+        "status": "active",
+        "branch": "Charlotte Sweets - Alexandria 2",
+        "verified_at": "2026-02-11 10:21:00",
+        "created_at": "2026-02-02 09:11:00",
+        "total_sales": 115863
+      },
+      {
+        "id": 2,
+        "first_name": "Youssef",
+        "last_name": "Salah",
+        "email": "youssef.salah2@example.com",
+        "phone": "01130000542",
+        "image": "https://i.pravatar.cc/150?img=12",
+        "status": "active",
+        "branch": "Charlotte Sweets - Tanta 3",
+        "verified_at": "2026-03-12 10:22:00",
+        "created_at": "2026-03-03 09:12:00",
+        "total_sales": 172774
+      }
+    ]
+  }
+}

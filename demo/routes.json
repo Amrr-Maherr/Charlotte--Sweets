@@ -1,0 +1,12 @@
+{
+  "/api/branch/:id": "/branches/:id",
+  "/api/manager/:id": "/managers/:id",
+  "/api/chef/:id": "/chefs/:id",
+  "/api/sale/:id": "/sales/:id",
+  "/api/delivery/:id": "/deliveries/:id",
+  "/api/banner/:id": "/banners/:id",
+  "/api/flower/:id": "/flowers/:id",
+  "/api/order/:id": "/orders/:id",
+  "/api/specialization/:id": "/specializations/:id",
+  "/api/*": "/$1"
+}
